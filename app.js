@@ -22,7 +22,13 @@ function applyTheme() {
   const t = themePref(), dark = t === "dark" || (t === "auto" && darkMQ.matches);
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   $('meta[name="theme-color"]').content = dark ? "#0b0f0e" : "#f2f4f3";
+  $("#theme-btn").setAttribute("aria-label", dark ? "Ganti ke mode terang" : "Ganti ke mode gelap");
 }
+// follows the system until the first tap, then remembers the explicit choice
+$("#theme-btn").addEventListener("click", () => {
+  localStorage.setItem(THEME_KEY, document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+  applyTheme();
+});
 darkMQ.addEventListener("change", applyTheme);
 applyTheme();
 
@@ -305,7 +311,7 @@ async function startSession(lvl, type) {
       </div>
       <div class="rate" id="rate">
         <button class="btn ghost" id="flip-btn" style="grid-column:1/-1">Lihat arti</button>
-        <button class="btn" id="r-yes">Hafal →</button><button class="btn no" id="r-no">← Belum</button>
+        <button class="btn no" id="r-no">← Belum</button><button class="btn" id="r-yes">Hafal →</button>
       </div>`;
     const card = $("#flash"), stampYes = $(".stamp.yes", card), stampNo = $(".stamp.no", card);
     let flipped = false, x = 0, stop = null, busy = false;
@@ -566,9 +572,6 @@ function renderAccount() {
       <button class="link" data-mode="${login ? "register" : "login"}">${login ? "Belum punya akun? Daftar" : "Sudah punya akun? Masuk"}</button>
       </section>`;
   }
-  html += `<p class="section-label">Tampilan</p>
-    <div class="seg" role="group" aria-label="Tema">${[["auto", "Otomatis"], ["light", "Terang"], ["dark", "Gelap"]].map(([v, l]) =>
-      `<button data-theme-pick="${v}" aria-pressed="${themePref() === v}">${l}</button>`).join("")}</div>`;
   html += `<p class="section-label">Tentang</p>
     <section class="card small">
       <p><b>Basic English by Just Speak</b>: belajar kosakata dan frasa bahasa Inggris level A1–B2, gratis.</p>
@@ -579,10 +582,6 @@ function renderAccount() {
     </section>`;
   view.innerHTML = html;
 
-  view.querySelectorAll("[data-theme-pick]").forEach((b) => b.addEventListener("click", () => {
-    if (b.dataset.themePick === "auto") localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, b.dataset.themePick);
-    applyTheme(); render();
-  }));
   view.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => { authMode = b.dataset.mode; syncState = ""; render(); }));
   $("#logout")?.addEventListener("click", async (e) => {
     e.target.disabled = true;

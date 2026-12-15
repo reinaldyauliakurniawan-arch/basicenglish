@@ -17,7 +17,7 @@
   --tabh: 64px;
   color-scheme: light;
 }
-/* data-theme is set from the user's choice (Akun → Tampilan), or the system setting on "Otomatis" */
+/* data-theme follows the system until the header button is tapped, then the stored choice */
 :root[data-theme="dark"] {
   color-scheme: dark;
   --brand-ink: #3fd4ab;
@@ -60,6 +60,14 @@ svg { width: 24px; height: 24px; fill: currentColor; flex: none; }
 }
 .brand img { display: block; height: 34px; width: auto; }
 :root[data-theme="dark"] .logo-light, :root:not([data-theme="dark"]) .logo-dark { display: none; }
+.theme-btn {
+  margin-left: auto; display: grid; place-items: center; width: 44px; height: 44px;
+  border: 0; border-radius: 999px; background: var(--line); color: var(--text);
+}
+.theme-btn:active { transform: scale(.92); }
+.theme-btn svg { width: 22px; height: 22px; fill: currentColor; }
+/* the icon shows where a tap takes you: moon in light mode, sun in dark mode */
+:root[data-theme="dark"] .icon-moon, :root:not([data-theme="dark"]) .icon-sun { display: none; }
 .tabs {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
   display: grid; grid-template-columns: repeat(4, 1fr);
@@ -74,7 +82,8 @@ svg { width: 24px; height: 24px; fill: currentColor; flex: none; }
 .tabs button[aria-current] { color: var(--brand-ink); }
 @media (min-width: 768px) {
   .tabs {
-    top: calc(env(safe-area-inset-top) + 8px); bottom: auto; left: auto; right: max(20px, calc((100vw - 680px) / 2));
+    top: calc(env(safe-area-inset-top) + 8px); bottom: auto; left: auto;
+    right: calc(max(20px, calc((100vw - 680px) / 2)) + 52px); /* leaves room for the theme button */
     z-index: 11; display: flex; gap: 4px; height: auto; padding: 4px;
     background: var(--line); border: 0; border-radius: 999px;
     -webkit-backdrop-filter: none; backdrop-filter: none;
