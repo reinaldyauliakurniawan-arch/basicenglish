@@ -1,4 +1,4 @@
--- Jalankan sekali di phpMyAdmin (tab SQL) pada database kamu.
+-- Dibuat otomatis oleh api.php saat pendaftaran pertama. Bisa juga dijalankan manual di phpMyAdmin.
 CREATE TABLE IF NOT EXISTS users (
   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   email VARCHAR(190) NOT NULL UNIQUE,

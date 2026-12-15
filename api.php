@@ -61,8 +61,13 @@ switch ($action) {
     case 'register':
         if (!$post) out(405, ['error' => 'method']);
         [$email, $pass] = credentials($input);
+        $add = fn() => $db->prepare('INSERT INTO users (email, pass) VALUES (?, ?)')->execute([$email, password_hash($pass, PASSWORD_DEFAULT)]);
         try {
-            $db->prepare('INSERT INTO users (email, pass) VALUES (?, ?)')->execute([$email, password_hash($pass, PASSWORD_DEFAULT)]);
+            try { $add(); } catch (PDOException $e) {
+                if ($e->errorInfo[1] !== 1146) throw $e;
+                $db->exec(file_get_contents(__DIR__ . '/schema.sql')); // first sign-up on a fresh database: create the tables
+                $add();
+            }
         } catch (PDOException $e) {
             if ($e->errorInfo[1] === 1062) out(409, ['error' => 'exists']);
             throw $e;
