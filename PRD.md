@@ -42,7 +42,7 @@ Flashcard dengan sistem Leitner 5 kotak.
 - Kartu depan: kata/frasa bahasa Inggris (+ jenis kata untuk kosakata).
 - Kartu belakang: arti bahasa Indonesia + contoh kalimat.
 - Tap/klik atau Spasi untuk membalik kartu.
-- Pengguna menilai diri, boleh tanpa membalik kartu dulu: **Hafal** (geser kiri / tombol / tombol ←) atau **Belum** (geser kanan / tombol / tombol →). Arahnya sama di semua cara.
+- Pengguna menilai diri, boleh tanpa membalik kartu dulu: **Hafal** (geser kartu ke kiri seperti "next" di media sosial / tombol "Hafal →" di kiri / panah →) atau **Belum** (geser ke kanan / tombol "← Belum" di kanan / panah ←).
 - Aturan kotak:
   - Kartu baru masuk kotak 1.
   - Hafal → naik satu kotak (maksimal 5). Belum → kembali ke kotak 1.

@@ -305,7 +305,7 @@ async function startSession(lvl, type) {
       </div>
       <div class="rate" id="rate">
         <button class="btn ghost" id="flip-btn" style="grid-column:1/-1">Lihat arti</button>
-        <button class="btn" id="r-yes">← Hafal</button><button class="btn no" id="r-no">Belum →</button>
+        <button class="btn" id="r-yes">Hafal →</button><button class="btn no" id="r-no">← Belum</button>
       </div>`;
     const card = $("#flash"), stampYes = $(".stamp.yes", card), stampNo = $(".stamp.no", card);
     let flipped = false, x = 0, stop = null, busy = false;
@@ -314,7 +314,7 @@ async function startSession(lvl, type) {
       x = nx;
       card.style.transform = `translateX(${x}px) rotate(${x * 0.04}deg)`;
       const p = Math.min(1, Math.abs(x) / 120);
-      stampYes.style.opacity = x < 0 ? p : 0; // left = hafal, everywhere: swipe, buttons, arrow keys
+      stampYes.style.opacity = x < 0 ? p : 0; // swipe left (like "next" on social apps) = hafal
       stampNo.style.opacity = x > 0 ? p : 0;
     };
     const flip = () => {
@@ -377,8 +377,8 @@ async function startSession(lvl, type) {
     keyHandler = (e) => {
       if (e.target.tagName === "BUTTON" && (e.key === " " || e.key === "Enter")) return; // let buttons click
       if (e.key === " " || (e.key === "Enter" && e.target === document.body)) { e.preventDefault(); if (!flipped) flip(); }
-      else if (e.key === "ArrowLeft") decide(true, 0);
-      else if (e.key === "ArrowRight") decide(false, 0);
+      else if (e.key === "ArrowRight") decide(true, 0); // matches the "Hafal →" label
+      else if (e.key === "ArrowLeft") decide(false, 0);
     };
     card.focus({ preventScroll: true });
   }
