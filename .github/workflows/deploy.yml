@@ -1,0 +1,31 @@
+name: Deploy ke InfinityFree
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+    steps:
+      - uses: actions/checkout@v4
+      # skipped (not failed) until the FTP secrets are added in repo settings
+      - if: env.FTP_SERVER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: htdocs/
+          # config.php is not in git, so it is never uploaded or deleted on the server
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            tools/**
+            *.md
+            schema.sql
+            config.sample.php

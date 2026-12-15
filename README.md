@@ -21,6 +21,16 @@ Catatan:
 - InfinityFree tidak bisa mengirim email, jadi **belum ada fitur lupa password**. Kalau ada pengguna yang lupa, hapus akunnya lewat phpMyAdmin (tabel `users`) supaya dia bisa daftar ulang. Progresnya ikut terhapus.
 - Halaman web dan `api.php` harus berada di situs yang sama. Pemeriksaan anti-bot InfinityFree akan memblokir permintaan dari domain lain.
 
+## Update otomatis dari GitHub
+
+Setiap kali ada push ke `main`, GitHub Actions (`.github/workflows/deploy.yml`) meng-upload file yang berubah ke `htdocs` lewat FTP. Setup sekali saja:
+
+1. Di InfinityFree, buka **Control Panel → FTP Details** dan catat *FTP Hostname* (misalnya `ftpupload.net`), *FTP Username* (`if0_...`), dan *FTP Password*.
+2. Di GitHub, buka repo lalu **Settings → Secrets and variables → Actions → New repository secret**. Buat tiga secret: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`.
+3. Buka tab **Actions → Deploy ke InfinityFree → Run workflow** untuk upload pertama.
+
+`config.php` tetap di-upload manual sekali lewat File Manager. File itu tidak ada di GitHub, jadi deploy tidak akan menimpa atau menghapusnya. Selama secret belum diisi, langkah upload dilewati dan tidak dianggap gagal.
+
 ## Tanpa login (GitHub Pages / Cloudflare Pages)
 
 Unggah `index.html style.css app.js assets/ data/` saja. Aplikasi otomatis jalan dalam **mode tamu**: progres tersimpan di browser masing-masing pengguna, dan menu login tidak muncul.
