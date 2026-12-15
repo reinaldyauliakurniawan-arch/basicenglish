@@ -1,7 +1,7 @@
 "use strict";
 /* Basic English by Just Speak — single-page app, no build step. */
 
-const LEVELS = ["A1", "A2", "B1", "B2"];
+const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const TYPES = { vocab: "Kosakata", phrases: "Frasa" };
 const INTERVAL = [0, 0, 1, 3, 7, 14]; // days until a card in box N comes back
 const SESSION = 20, NEW_PER_SESSION = 10, EXAM_SIZE = 20, PASS = 80;
@@ -574,8 +574,8 @@ function renderAccount() {
   }
   html += `<p class="section-label">Tentang</p>
     <section class="card small">
-      <p><b>Basic English by Just Speak</b>: belajar kosakata dan frasa bahasa Inggris level A1–B2, gratis.</p>
-      <p>Daftar kata: CEFR-J Wordlist v1.5, Tono Laboratory, Tokyo University of Foreign Studies. Terjemahan sebagian dari
+      <p><b>Basic English by Just Speak</b>: belajar kosakata dan frasa bahasa Inggris level A1–C2, gratis.</p>
+      <p>Daftar kata: CEFR-J Wordlist v1.5, Tono Laboratory, Tokyo University of Foreign Studies (A1–B2) dan Octanove Vocabulary Profile C1/C2, Octanove Labs (CC BY-SA 4.0). Terjemahan sebagian dari
       <a href="https://en.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA 4.0) dan FreeDict eng-ind.
       Contoh kalimat dari <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR).
       Data materi dirilis dengan lisensi CC BY-SA 4.0.</p>

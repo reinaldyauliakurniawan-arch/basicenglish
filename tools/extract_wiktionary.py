@@ -1,5 +1,5 @@
 """Reads the kaikki.org English Wiktionary dump and keeps Indonesian translations for
-CEFR-J headwords, main sense first. Output: raw/wikt_id.json  {word: {pos: [translations]}}
+CEFR-J + Octanove C1/C2 headwords, main sense first. Output: raw/wikt_id.json  {word: {pos: [translations]}}
 Download first: curl -L -o tools/raw/en.jsonl.gz https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz"""
 import csv, gzip, json
 from collections import Counter
@@ -7,7 +7,8 @@ from pathlib import Path
 
 RAW = Path(__file__).parent / "raw"
 need = set()
-for r in csv.DictReader(open(RAW / "cefrj.csv", encoding="utf-8")):
+for r in [*csv.DictReader(open(RAW / "cefrj.csv", encoding="utf-8")),
+          *csv.DictReader(open(RAW / "octanove-c1c2.csv", encoding="utf-8"))]:
     for v in r["headword"].split("/"):
         need.update((v.strip(), v.strip().lower()))
 

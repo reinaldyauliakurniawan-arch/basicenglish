@@ -1,6 +1,6 @@
 # Basic English by Just Speak
 
-Aplikasi web untuk belajar kosakata dan frasa bahasa Inggris level A1–B2: mode hafalan (flashcard + spaced repetition) dan mode ujian. Lihat [PRD.md](PRD.md).
+Aplikasi web untuk belajar kosakata dan frasa bahasa Inggris level A1–C2: mode hafalan (flashcard + spaced repetition) dan mode ujian. Lihat [PRD.md](PRD.md).
 
 Isi: 6.840 kosakata dan 968 frasa.
 
@@ -61,8 +61,8 @@ Materi ada di `data/*.json`. Untuk koreksi kecil, edit file itu langsung. Untuk 
 
 ## Sumber & lisensi materi
 
-- Daftar kata dan level: CEFR-J Wordlist v1.5, Tono Laboratory, TUFS (bebas untuk riset dan komersial, wajib mencantumkan sumber).
-- Terjemahan: sebagian dari Wiktionary (CC BY-SA 4.0) dan FreeDict eng-ind, sisanya ditulis manual.
+- Daftar kata dan level: CEFR-J Wordlist v1.5, Tono Laboratory, TUFS (A1–B2; bebas untuk riset dan komersial, wajib mencantumkan sumber) dan Octanove Vocabulary Profile C1/C2, Octanove Labs (CC BY-SA 4.0).
+- Terjemahan: sebagian dari Wiktionary (CC BY-SA 4.0) dan FreeDict eng-ind, sisanya ditulis manual (termasuk sebagian besar kata C1/C2).
 - Contoh kalimat kosakata: Tatoeba (CC BY 2.0 FR).
 - Frasa dan contohnya ditulis khusus untuk aplikasi ini.
 

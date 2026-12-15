@@ -1,6 +1,6 @@
 # PRD — Basic English by Just Speak
 
-Aplikasi web untuk orang Indonesia yang belajar bahasa Inggris secara mandiri, level CEFR A1, A2, B1, dan B2.
+Aplikasi web untuk orang Indonesia yang belajar bahasa Inggris secara mandiri, level CEFR A1, A2, B1, B2, C1, dan C2.
 
 Status: disetujui lewat sesi grilling, 15 Des 2026.
 
@@ -22,7 +22,7 @@ Penutur bahasa Indonesia, dari pemula sampai menengah-atas, yang belajar di HP (
 |---|---|
 | Bahasa UI | Indonesia |
 | Arti kata/frasa | Bahasa Indonesia, plus 1 contoh kalimat bahasa Inggris |
-| Level | A1, A2, B1, B2, bebas dipilih (tidak dikunci) |
+| Level | A1, A2, B1, B2, C1, C2, bebas dipilih (tidak dikunci) |
 | Akun | Opsional. Tamu bisa langsung pakai; login dengan email + password menyinkronkan progres antar device. Tanpa reset password (InfinityFree tidak bisa kirim email) |
 | Hosting | InfinityFree: halaman + `api.php` (PHP) + MySQL di satu situs. GitHub/Cloudflare Pages tetap bisa, tapi hanya mode tamu |
 | Konten | File data JSON di dalam aplikasi, ribuan entri, disusun dari sumber open source + kurasi |
@@ -32,7 +32,7 @@ Penutur bahasa Indonesia, dari pemula sampai menengah-atas, yang belajar di HP (
 ## 4. Fitur
 
 ### 4.1 Pilih level & jenis materi
-- Pilihan level: A1 / A2 / B1 / B2. Pilihan terakhir diingat.
+- Pilihan level: A1 / A2 / B1 / B2 / C1 / C2. Pilihan terakhir diingat.
 - Pilihan jenis: Kosakata atau Frasa.
 - Tiap level menampilkan ringkasan: jumlah item, berapa yang sudah hafal, skor ujian terbaik.
 
@@ -77,7 +77,7 @@ Flashcard dengan sistem Leitner 5 kotak.
 
 ## 5. Konten
 
-Isi saat ini (semua kata A1–B2 dari CEFR-J, kecuali bentuk infleksi seperti "is" dan "did"):
+Isi saat ini (semua kata A1–B2 dari CEFR-J dan C1–C2 dari Octanove Vocabulary Profile, kecuali bentuk infleksi seperti "is" dan "did"):
 
 | Level | Kosakata | Frasa |
 |---|---|---|
@@ -85,10 +85,13 @@ Isi saat ini (semua kata A1–B2 dari CEFR-J, kecuali bentuk infleksi seperti "i
 | A2 | 1.240 | 243 |
 | B1 | 2.139 | 239 |
 | B2 | 2.411 | 244 |
+| C1 | 912 | 260 |
+| C2 | 871 | 220 |
 
 Isi frasa per level:
 - A1–A2: ungkapan sehari-hari (sapaan, meminta tolong, belanja, arah, dll).
 - B1–B2: collocation, phrasal verb, dan sebagian idiom.
+- C1–C2: idiom lanjutan, kolokasi formal, ungkapan akademik, dan ungkapan sastra/Latin.
 
 Format data (`data/<level>-<jenis>.json`), array objek:
 

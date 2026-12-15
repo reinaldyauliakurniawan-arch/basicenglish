@@ -3091,3 +3091,1417 @@ yearn|merindukan
 youthful|awet muda
 zebra|zebra
 zip|ritsleting
+ideal|ideal, sempurna
+influenza|flu, influenza
+mausoleum|makam megah
+ritual|ritual, upacara
+# C1/C2 (Octanove), hand-translated
+abound|berlimpah
+abstraction|abstraksi
+acoustic|akustik
+acoustically|secara akustik
+acutely|sangat, secara tajam
+adjoin|berbatasan dengan
+adjoining|bersebelahan
+adjustable|dapat disetel
+advantageous|menguntungkan
+adversary|lawan, musuh
+advisory|bersifat penasihat
+aesthetically|secara estetis
+agreeable|menyenangkan, setuju
+aimless|tanpa tujuan
+aimlessly|tanpa arah tujuan
+alienate|mengasingkan, menjauhkan
+align|menyelaraskan, menyejajarkan
+allege|menuduh, mendakwa
+alleviate|meringankan
+altruistic|altruistis, mementingkan orang lain
+amid|di tengah-tengah
+amply|secara cukup, berlimpah
+anchored|tertambat, berlabuh
+animatedly|dengan bersemangat
+anticlimactic|antiklimaks, mengecewakan
+antics|tingkah konyol
+antiquated|kuno, ketinggalan zaman
+appall|membuat ngeri
+appalling|mengerikan, sangat buruk
+appallingly|sangat buruk
+apprehensive|cemas, khawatir
+apprentice|murid magang
+apprenticeship|masa magang
+apt|tepat, cocok
+apt to|cenderung untuk
+aqua|biru kehijauan
+artistically|secara artistik
+assertion|pernyataan tegas
+atmospheric|atmosferis, penuh suasana
+avid|bersemangat, gemar
+baldly|secara blak-blakan
+batter|adonan, memukuli
+battered|rusak, babak belur
+bearded|berjenggot
+beforehand|sebelumnya
+beguiling|memikat
+beguilingly|secara memikat
+believably|secara meyakinkan
+benign|ramah, jinak
+benignly|dengan ramah
+bequeath|mewariskan
+billiards|biliar
+blankness|kekosongan
+bliss|kebahagiaan
+blister|lepuh, melepuh
+blithely|dengan riang tanpa peduli
+blockbuster|film laris
+bubbly|ceria, berbuih
+buffoon|badut, orang konyol
+bulk|sebagian besar, jumlah besar
+bulk up|menambah massa otot
+bulky|besar dan berat
+bureaucratically|secara birokratis
+candid|terus terang
+candidly|dengan terus terang
+carpenter|tukang kayu
+carpentry|pertukangan kayu
+carrier|pengangkut, maskapai
+cavity|rongga, lubang gigi
+ceaseless|tiada henti
+ceaselessly|tanpa henti
+cessation|penghentian
+chaotically|secara kacau
+charter|piagam, menyewa
+chauffer|sopir pribadi
+chill|hawa dingin, mendinginkan
+chilly|dingin
+chisel|memahat
+chiselled|terpahat, tegas (wajah)
+churn|mengaduk
+circulate|beredar, mengedarkan
+citation|kutipan
+cite|mengutip, menyebutkan
+clammy|lembap dan lengket
+classy|berkelas
+claustrophobia|klaustrofobia
+claustrophobic|sesak, klaustrofobik
+cleanly|dengan bersih
+clench|mengepalkan, mengatupkan
+cleverness|kepandaian
+climactic|klimaks
+cloak|jubah, mantel
+closeness|kedekatan
+clutter|barang berserakan, mengacaukan
+commend|memuji
+commendation|pujian, penghargaan
+commercially|secara komersial
+compel|memaksa
+compliantly|dengan patuh
+complimentary|gratis, bersifat memuji
+comply|mematuhi
+comprise|terdiri atas
+compromised|terganggu, dibobol
+compulsion|dorongan kuat, paksaan
+con|penipuan, menipu
+concur|setuju
+conditional|bersyarat
+conditionally|secara bersyarat
+confinement|kurungan
+conform|menyesuaikan diri
+conformity|kesesuaian, kepatuhan
+congregate|berkumpul
+conjure|menyulap, membayangkan
+connoisseur|ahli penikmat
+conscientious|teliti, tekun
+conscientiously|dengan teliti
+conservatory|rumah kaca, konservatori
+conserve|menghemat, melestarikan
+constraint|batasan, kendala
+consultancy|jasa konsultasi
+contested|diperebutkan, dipersoalkan
+contextually|secara kontekstual
+corps|korps
+cost-effective|hemat biaya
+coupled|digabungkan
+coverage|liputan, cakupan
+crave|sangat menginginkan
+craving|keinginan kuat, ngidam
+creamy|lembut seperti krim
+credible|dapat dipercaya
+credibly|secara meyakinkan
+criteria|kriteria
+crudely|secara kasar
+crumble|hancur, runtuh
+cynic|orang sinis
+cynical|sinis
+cynically|dengan sinis
+cynicism|sinisme
+damply|dengan lembap
+darkroom|kamar gelap
+daunt|menciutkan nyali
+daunting|menakutkan, berat
+daydream|melamun
+debut|debut, penampilan pertama
+deceit|tipu daya
+degrade|merendahkan, menurunkan mutu
+degrading|merendahkan martabat
+demise|kematian, keruntuhan
+demo|demo, peragaan
+demographically|secara demografis
+depict|menggambarkan
+depiction|penggambaran
+detest|sangat membenci
+detestable|menjijikkan
+detriment|kerugian
+detrimental|merugikan
+detrimentally|secara merugikan
+detritus|puing, sisa-sisa
+devotee|penggemar setia
+digitalization|digitalisasi
+digitalize|mendigitalkan
+discard|membuang
+disillusionment|kekecewaan
+dismal|suram, menyedihkan
+dismally|secara menyedihkan
+dismay|kecemasan, kekecewaan
+dispensary|apotek
+dispense|membagikan, mengeluarkan
+disquieting|meresahkan
+dissect|membedah
+dissection|pembedahan
+diverge|menyimpang, berbeda arah
+divergence|perbedaan, penyimpangan
+divergent|berbeda
+docile|jinak, penurut
+docilely|dengan patuh
+domestically|di dalam negeri
+domesticate|menjinakkan
+domestication|penjinakan
+dominant|dominan
+dominantly|secara dominan
+domination|dominasi, penguasaan
+dramatist|penulis drama
+drawback|kekurangan
+durable|tahan lama
+duration|durasi, lamanya
+dutiful|patuh, berbakti
+dutifully|dengan patuh
+dynamically|secara dinamis
+eccentric|eksentrik, aneh
+eccentrically|secara eksentrik
+eclectic|eklektik, beragam
+eclectically|secara eklektik
+ecstatically|dengan sangat gembira
+effortless|tanpa usaha, mudah
+elaborate|rumit, menguraikan
+elaboration|penjabaran
+elevate|mengangkat, meninggikan
+elitist|elitis
+elongate|memanjangkan
+elude|menghindar, luput
+elusive|sukar ditangkap
+embark|memulai, naik kapal
+engross|menyita perhatian
+engrossing|mengasyikkan
+enormously|sangat
+enterprising|giat, penuh inisiatif
+enviable|membuat iri
+envisage|membayangkan
+estimation|perkiraan, penilaian
+ethical|etis
+ethically|secara etis
+evoke|membangkitkan
+ewe|domba betina
+exert|mengerahkan
+exhibitionist|orang yang suka pamer
+exhilarate|menggembirakan
+exhilarating|menggembirakan, mendebarkan
+exhilaration|kegembiraan
+exotically|secara eksotis
+expedite|mempercepat
+explanatory|bersifat menjelaskan
+exploitation|eksploitasi
+explosively|secara eksplosif
+exterior|bagian luar
+extravagance|pemborosan
+exuberance|semangat meluap
+exuberant|penuh semangat
+exuberantly|dengan penuh semangat
+fabulously|luar biasa
+facial|perawatan wajah, wajah
+fanatic|fanatik
+fanatically|secara fanatik
+fanciful|khayal, tidak realistis
+farce|lelucon, sandiwara konyol
+fatality|korban jiwa
+favorably|dengan baik, menguntungkan
+ferocious|ganas
+ferociously|dengan ganas
+fiddle|biola, mengutak-atik
+fiddler|pemain biola
+fiddly|rumit, perlu ketelitian
+fiend|iblis, penggemar berat
+fiendish|jahat, sangat sulit
+fiendishly|luar biasa (sulit)
+fiercely|dengan sengit
+flatter|menyanjung
+flattery|sanjungan
+flick|menjentik
+flicker|kedipan cahaya
+flourish|berkembang pesat
+forensic|forensik
+forfeit|kehilangan hak, menyerahkan
+formality|formalitas
+formulate|merumuskan
+fragmentation|fragmentasi, perpecahan
+frostily|dengan dingin
+frosty|sangat dingin, tidak ramah
+gamely|dengan berani
+gape|menganga
+geological|geologis
+geologically|secara geologis
+ghostly|seperti hantu
+gig|pertunjukan musik, pekerjaan lepas
+glean|mengumpulkan sedikit demi sedikit
+glum|murung
+glumly|dengan murung
+gnaw|menggerogoti
+gourmet|ahli makanan, makanan istimewa
+grounds|alasan, halaman
+gruelling|melelahkan
+gruesome|mengerikan
+gruesomely|secara mengerikan
+gush|memancar, bicara berlebihan
+gushing|memancar, berlebihan
+gushingly|secara berlebihan
+gusto|semangat
+gypsy|gipsi
+harass|mengganggu, melecehkan
+harassment|pelecehan, gangguan
+headstrong|keras kepala
+heifer|sapi dara
+heighten|meningkatkan
+hibernation|hibernasi
+hostile|bermusuhan
+hostility|permusuhan
+hypocritically|secara munafik
+immense|sangat besar
+immensely|sangat
+immortalize|mengabadikan
+imp|anak nakal, jin kecil
+impede|menghambat
+impediment|hambatan
+impersonal|tidak bersifat pribadi, dingin
+impersonally|secara dingin
+impersonate|menyamar sebagai, menirukan
+impersonation|penyamaran, peniruan
+impersonator|peniru
+impervious|kedap, tidak terpengaruh
+impish|nakal
+impishly|dengan nakal
+implicate|melibatkan
+impoverished|miskin
+incisor|gigi seri
+inclusion|pencantuman, inklusi
+inclusive|inklusif
+inclusively|secara inklusif
+indefinitely|tanpa batas waktu
+individuality|individualitas
+induct|melantik
+inexcusable|tak termaafkan
+inexcusably|secara tak termaafkan
+inexhaustible|tak habis-habisnya
+inexplicable|tak dapat dijelaskan
+inexplicably|secara tak terjelaskan
+ingenious|cerdik
+ingenuity|kecerdikan
+inherent|melekat, bawaan
+inherently|pada dasarnya
+inheritance|warisan
+innovate|berinovasi
+insecurely|dengan tidak aman
+insensitive|tidak peka
+insensitively|dengan tidak peka
+insightful|berwawasan
+insightfully|dengan penuh wawasan
+instinctively|secara naluriah
+insubordinate|membangkang
+insubordinately|secara membangkang
+insubordination|pembangkangan
+integral|integral, tak terpisahkan
+interject|menyela
+intuit|mengetahui secara intuitif
+intuitively|secara intuitif
+irate|sangat marah
+irately|dengan marah
+isolate|mengisolasi
+isolated|terpencil, terisolasi
+itinerary|rencana perjalanan
+jersey|kaus olahraga
+justly|dengan adil
+juvenile|remaja, kekanak-kanakan
+lackluster|membosankan, kurang bersemangat
+lapse|kekhilafan, berakhir
+lavatory|toilet, kamar kecil
+lethargic|lesu
+lethargically|dengan lesu
+liaison|penghubung
+likelihood|kemungkinan
+limitless|tak terbatas
+linearly|secara linear
+ludicrously|secara menggelikan
+macabre|mengerikan, seram
+magnetically|secara magnetis
+malfunction|tidak berfungsi
+manicure|manikur
+marginal|kecil, marginal
+marginally|sedikit
+mark-up|kenaikan harga
+marvel|mengagumi, kagum
+maternal|keibuan
+maternalistic|bersifat keibuan
+meaningless|tidak bermakna
+meaninglessly|tanpa makna
+mechanism|mekanisme
+methodical|metodis, teratur
+mingle|berbaur
+minutiae|detail kecil
+misplace|salah menaruh
+monotonous|monoton
+monotonously|secara monoton
+monotony|kemonotonan
+motley|beraneka ragam
+mountaineer|pendaki gunung
+munch|mengunyah
+mutually|secara timbal balik
+mythological|mitologis
+naively|secara naif
+naivety|kenaifan
+naturalness|kealamian
+neglectful|lalai
+negligent|lalai, ceroboh
+negligently|dengan lalai
+negligible|dapat diabaikan
+neutralization|netralisasi
+neutralize|menetralkan
+nocturnal|aktif di malam hari
+nondescript|biasa saja, tak menarik
+norms|norma
+notwithstanding|meskipun
+oblige|mewajibkan, membantu
+obscure|tidak jelas, mengaburkan
+obscurely|secara samar
+occupant|penghuni
+occupational|berkaitan dengan pekerjaan
+oddity|keanehan
+offspring|keturunan
+orchard|kebun buah
+ordinarily|biasanya
+ornamental|hias
+outset|awal, permulaan
+overalls|baju terusan kerja
+overdraft|cerukan, penarikan berlebih
+oversee|mengawasi
+overseer|pengawas
+panoramic|panorama
+paternal|kebapakan, dari pihak ayah
+paternalistic|paternalistik
+pathos|rasa iba, kepiluan
+paywall|dinding berbayar
+pendulous|menggantung
+perceptive|tanggap, peka
+perceptively|dengan tanggap
+perpetuate|melanggengkan
+persecution|penganiayaan
+personalize|menyesuaikan secara pribadi
+persuasively|secara meyakinkan
+pertain to|berkaitan dengan
+pertinent|relevan
+phenomenally|luar biasa
+physicality|kefisikan
+physique|bentuk tubuh
+pinnacle|puncak
+pioneer|pelopor
+placid|tenang
+placidly|dengan tenang
+plaque|plakat, plak
+plausibility|kemungkinan masuk akal
+plausible|masuk akal
+plausibly|secara masuk akal
+pleasurable|menyenangkan
+ploy|siasat
+plummet|anjlok
+plunge|terjun, menjunam
+poetess|penyair wanita
+poise|ketenangan, keseimbangan
+popularization|pemasyarakatan, popularisasi
+portable|portabel, mudah dibawa
+portray|menggambarkan, memerankan
+portrayal|penggambaran
+posture|postur, sikap tubuh
+pounce|menerkam
+preach|berkhotbah
+preacher|pengkhotbah
+precision|ketepatan, presisi
+premier|utama, perdana menteri
+premise|premis, dasar pemikiran
+premises|lokasi, bangunan
+primitively|secara primitif
+principally|terutama
+privileged|beruntung, istimewa
+profess|menyatakan, mengaku
+profound|mendalam
+profoundly|sangat, secara mendalam
+prohibitive|sangat mahal, melarang
+prohibitively|terlalu (mahal)
+proliferate|berkembang biak pesat
+prolific|produktif
+prolifically|secara produktif
+prop|penyangga, menopang
+prospective|calon, yang akan datang
+provisions|perbekalan, ketentuan
+provocatively|secara provokatif
+provoke|memancing, memprovokasi
+prowl|berkeliaran mengintai
+psyche|jiwa
+psychiatric|psikiatris
+purity|kemurnian
+quip|sindiran lucu
+radiator|radiator
+rapport|hubungan baik
+rarity|kelangkaan, barang langka
+raunchily|secara cabul
+raunchy|cabul, vulgar
+readable|mudah dibaca
+realism|realisme
+realist|realis
+reap|menuai
+reassurance|penenteraman
+reassure|menenangkan, meyakinkan
+recharge|mengisi ulang
+recognizable|mudah dikenali
+recognizably|secara jelas terlihat
+rediscover|menemukan kembali
+refreshing|menyegarkan
+refreshingly|secara menyegarkan
+refurbish|merenovasi
+refurbishment|renovasi
+relapse|kambuh
+relinquish|melepaskan
+reluctantly|dengan enggan
+remedial|perbaikan, remedial
+reminisce|mengenang
+reminiscent|mengingatkan pada
+remorse|penyesalan
+remorsefully|dengan menyesal
+remorseless|tanpa belas kasihan
+remorselessly|tanpa ampun
+remotely|dari jauh, sedikit pun
+removed|jauh, terpisah
+rendering|penyajian, terjemahan
+renown|kemasyhuran
+repel|menolak, mengusir
+repellant|pengusir (serangga)
+repertory|repertoar
+repute|dianggap
+resilient|tangguh
+resin|resin, getah
+respite|jeda, istirahat
+restoration|pemulihan, restorasi
+restorative|memulihkan
+retrace|menelusuri kembali
+revealing|mengungkapkan, terbuka
+revere|memuja, menghormati
+riveting|memukau
+robustly|dengan kokoh
+rotate|berputar, bergiliran
+roundup|ringkasan, penggerebekan
+rudiments|dasar-dasar
+rumble|gemuruh
+rustle|gemeresik
+ruthless|kejam
+ruthlessness|kekejaman
+sacrifice|pengorbanan, berkorban
+salivate|mengeluarkan air liur
+saloon|bar, sedan
+salvage|menyelamatkan
+sarcastically|dengan sinis
+sauna|sauna
+scathing|pedas, tajam (kritik)
+scorn|cemoohan
+scornful|mencemooh
+scornfully|dengan mencemooh
+scrutinize|meneliti dengan cermat
+sedate|tenang, membius
+sedately|dengan tenang
+self-conscious|canggung, malu
+self-worth|harga diri
+sentient|berperasaan, sadar
+sentimental|sentimental
+sentimentally|secara sentimental
+settee|sofa panjang
+shambles|kekacauan
+shortlist|daftar pendek, menyaring
+showy|mencolok
+simplicity|kesederhanaan
+sketchbook|buku sketsa
+slack|kendur, lalai
+slackly|dengan kendur
+slob|orang jorok
+smug|puas diri, sombong
+smugly|dengan sombong
+snooze|tidur sebentar
+somber|muram
+somberly|dengan muram
+spacious|luas, lapang
+spartan|sederhana, keras
+speculative|spekulatif
+spontaneous|spontan
+spontaneously|secara spontan
+sprawl|meluas tak teratur, terkapar
+squander|menghambur-hamburkan
+staccato|terputus-putus
+staggering|mengejutkan, luar biasa
+stamina|stamina
+staple|makanan pokok, staples
+startling|mengejutkan
+startlingly|secara mengejutkan
+stately|megah, anggun
+stiffen|mengeras, menegang
+stimuli|rangsangan
+stoke|mengobarkan
+strap|tali, mengikat
+strapping|kekar
+stray|tersesat, liar
+stressfully|dengan penuh tekanan
+stretching|peregangan
+structurally|secara struktural
+stuffily|dengan pengap, kaku
+stuffiness|kepengapan
+stuffy|pengap, kaku
+stylistic|gaya bahasa, stilistik
+stylistically|secara gaya
+subordinate|bawahan
+substantially|secara signifikan
+subtly|secara halus
+suburban|pinggiran kota
+suburbia|daerah pinggiran kota
+succulent|lezat berair, sukulen
+succulently|dengan lezat
+suds|busa sabun
+suffice|cukup
+superficial|dangkal
+superficially|secara dangkal
+supple|lentur
+sustainably|secara berkelanjutan
+swap|bertukar
+synthetically|secara sintetis
+tact|kebijaksanaan, kepekaan
+tactful|bijaksana
+tactfully|dengan bijaksana
+tangle|kusut, kekusutan
+tangled|kusut
+tantamount|sama dengan
+tantrum|amukan
+tastebud|kuncup pengecap
+taut|tegang, kencang
+tautly|dengan tegang
+tedious|membosankan
+tediously|secara membosankan
+tedium|kebosanan
+telltale|tanda yang jelas
+temperament|watak
+temperamental|mudah berubah suasana hati
+temperamentally|secara watak
+thereby|dengan demikian
+timid|pemalu
+tinker|mengutak-atik
+torturous|menyiksa
+toughness|ketangguhan
+tract|bidang tanah, saluran
+tranquil|tenang, damai
+tranquility|ketenangan
+transatlantic|lintas Atlantik
+transfix|memukau, terpaku
+transit|transit, angkutan
+trauma|trauma
+trying|melelahkan, menjengkelkan
+turmoil|kekacauan, gejolak
+turn to|beralih ke, meminta bantuan
+tycoon|taipan, konglomerat
+unassisted|tanpa bantuan
+unconventional|tidak lazim
+unconvincing|tidak meyakinkan
+unconvincingly|secara tidak meyakinkan
+undaunted|tak gentar
+unenviable|tidak menyenangkan
+unenviably|secara tidak menyenangkan
+uneventful|tanpa kejadian berarti
+uninspiring|tidak menarik
+unison|serempak
+unmanageable|sulit diatur
+unmusical|tidak musikal
+unmusically|secara tidak musikal
+unoccupied|kosong, tidak berpenghuni
+unplug|mencabut steker
+unreliably|secara tidak dapat diandalkan
+unscathing|-
+unsettle|meresahkan
+unsettling|meresahkan
+unsustainable|tidak berkelanjutan
+unsustainably|secara tidak berkelanjutan
+untangle|mengurai
+untangled|terurai
+unwaveringly|dengan teguh
+upheaval|pergolakan
+venerate|memuliakan
+veneration|pemuliaan
+ventilate|memberi ventilasi
+verandah|beranda
+verdict|putusan, vonis
+versatile|serba bisa
+versatility|keserbagunaan
+vertical|vertikal, tegak lurus
+verve|semangat
+vicious|kejam, ganas
+viciously|dengan kejam
+victorious|menang, berjaya
+victoriously|dengan penuh kemenangan
+voluntarily|secara sukarela
+voracious|rakus
+voraciously|dengan rakus
+wares|barang dagangan
+wary|waspada
+waterfront|tepi laut, tepi sungai
+wayside|pinggir jalan
+whilst|sementara
+wicked|jahat, keren sekali
+wickedly|dengan jahat
+withdrawn|pendiam, menarik diri
+wizened|keriput
+woo|merayu, membujuk
+wooded|berhutan
+wrangle|bertengkar
+wry|masam, sinis lucu
+wryly|dengan senyum masam
+zany|konyol, lucu
+aberration|penyimpangan
+abhorrent|menjijikkan
+abhorrently|secara menjijikkan
+abject|hina, sangat menyedihkan
+abundantly|berlimpah, sangat
+accrue|bertambah, terakumulasi
+acreage|luas tanah
+acrobatically|secara akrobatik
+acrobatics|akrobat
+ad lib|spontan, tanpa naskah
+ad-lib|berimprovisasi
+additive|zat aditif
+adept|mahir
+adornment|hiasan
+adulterate|mencampur dengan bahan rendah
+affectation|kepura-puraan
+aghast|terperanjat
+agile|lincah
+agility|kelincahan
+all-encompassing|mencakup segalanya
+allegorical|alegoris, kiasan
+allot|membagikan, menjatah
+allotment|jatah, petak kebun
+allude|menyinggung secara tidak langsung
+amorphous|tak berbentuk
+amorphously|tanpa bentuk jelas
+anarchic|anarkis, kacau
+angst|kecemasan mendalam
+angsty|gelisah, penuh kecemasan
+angularity|kesudutan
+annex|bangunan tambahan, mencaplok
+anonymity|anonimitas
+antediluvian|sangat kuno
+anthropological|antropologis
+anthropologically|secara antropologis
+anticlimactically|secara antiklimaks
+antithetical|berlawanan
+apprehend|menangkap, memahami
+aptitude|bakat
+arcane|misterius, rahasia
+arcanely|secara misterius
+archetypal|khas, arketipe
+archetype|arketipe, contoh khas
+archival|arsip
+ardor|semangat membara
+arduous|sulit, berat
+arduously|dengan susah payah
+armory|gudang senjata
+artifice|tipu daya, kepandaian
+athleticism|kemampuan atletik
+attributive|atributif
+attrition|pengikisan, penyusutan
+attuned|selaras, peka
+austere|keras, sederhana
+austerely|dengan bersahaja
+automate|mengotomatiskan
+autonomously|secara mandiri
+autopilot|pilot otomatis
+averse|enggan, tidak suka
+avian|berkaitan dengan burung
+babble|mengoceh
+banish|mengusir, membuang
+baroque|barok
+bauble|perhiasan murah
+behest|perintah, permintaan
+belligerence|sikap suka berperang
+belligerent|agresif, suka bertengkar
+beneficiary|penerima manfaat
+bereft|kehilangan
+bereftly|dengan merasa kehilangan
+blandishment|bujukan
+blight|penyakit tanaman, merusak
+blitz|serangan kilat
+blubber|lemak ikan paus
+blubbery|berlemak
+blurb|keterangan singkat promosi
+bona fide|asli, sungguhan
+bout|serangan (penyakit), pertandingan
+brandish|mengacung-acungkan
+brevity|keringkasan
+brim|penuh sampai ke bibir
+brink|tepi, ambang
+brood|merenung murung, anak-anak (hewan)
+brouhaha|kehebohan
+buccaneer|bajak laut
+buffoonery|kelakuan konyol
+burgeoning|sedang berkembang pesat
+caffeinate|memberi kafein
+calamitously|secara bencana
+calamity|malapetaka
+callous|tidak berperasaan
+callously|dengan tidak berperasaan
+calorific|berkalori
+capacious|luas, lapang
+carbonize|mengarangkan
+catastrophically|secara dahsyat
+cay|pulau karang kecil
+centralized|terpusat
+choreographical|koreografis
+chronologically|secara kronologis
+chrysalis|kepompong
+cinematographer|sinematografer
+cinematography|sinematografi
+circumnavigate|mengelilingi
+circumnavigation|pelayaran keliling
+clinch|memastikan, memenangkan
+cloister|biara, serambi biara
+cloistered|terkurung, terasing
+coax|membujuk
+cocoon|membungkus, melindungi
+cogently|secara meyakinkan
+cognitive|kognitif
+collide|bertabrakan
+collider|alat pemercepat partikel
+colloquial|bahasa sehari-hari
+colloquially|dalam bahasa sehari-hari
+commensurate|sepadan
+commensurately|secara sepadan
+commode|kursi toilet
+compellingly|secara memikat
+computerize|mengomputerisasi
+conciliatory|bersifat mendamaikan
+concurrence|persetujuan
+condone|membiarkan, memaafkan
+conduit|saluran
+confabulate|mengarang cerita
+confabulation|konfabulasi
+confrontational|konfrontatif
+confrontationally|secara konfrontatif
+conglomerate|konglomerat
+conjecture|dugaan, menduga
+connote|mengandung makna tambahan
+consign|menyerahkan, mengirimkan
+consignment|kiriman barang
+consternation|kecemasan, kebingungan
+constrained|terbatas, terkekang
+contagion|penularan
+contemptuous|menghina
+contemptuously|dengan menghina
+contractual|kontraktual
+contractually|secara kontraktual
+contraption|alat aneh
+contrive|merekayasa, mengatur
+cordon|memasang barikade
+correlate|berkorelasi
+cosset|memanjakan
+counsel|nasihat, penasihat hukum
+counterproductively|secara kontraproduktif
+crippling|melumpuhkan
+crystallization|kristalisasi
+cull|memusnahkan sebagian, memilih
+cultish|seperti sekte
+curate|mengkurasi
+curator|kurator
+dampen|meredam, membasahi
+deaden|meredam, mematikan rasa
+decentralize|mendesentralisasi
+declination|deklinasi, penolakan
+deficiently|secara kurang
+delicatessen|toko makanan siap saji
+demystification|penjelasan, demistifikasi
+demystify|menjelaskan secara sederhana
+denote|menandakan
+denounce|mengecam
+denunciation|kecaman
+depraved|bejat
+depravity|kebejatan
+deprecate|mencela
+deprecatingly|dengan merendahkan
+depressive|depresif
+derelict|terlantar
+derision|cemoohan
+derisive|mengejek
+derisively|dengan mengejek
+deterrent|penangkal
+detract|mengurangi (nilai)
+deviant|menyimpang
+deviantly|secara menyimpang
+diligently|dengan tekun
+diminish|berkurang, mengurangi
+disdainful|meremehkan
+disparage|meremehkan
+disparagement|peremehan
+disparaging|meremehkan
+disparagingly|dengan meremehkan
+dispersal|penyebaran
+disperse|membubarkan, menyebar
+dissemble|berpura-pura
+disseminate|menyebarluaskan
+dissension|perselisihan
+distill|menyuling, menyaring inti
+distillation|penyulingan
+dole out|membagi-bagikan
+domesticity|kehidupan rumah tangga
+drabness|kesuraman
+dribble|meneteskan, menggiring bola
+drudgery|kerja membosankan
+dubiously|dengan ragu
+ebb|surut
+eccentricity|keeksentrikan
+echolocate|menggunakan ekolokasi
+economize|berhemat
+ecotourism|ekowisata
+edification|pencerahan
+edify|mencerahkan, mendidik
+egalitarian|egaliter
+elated|sangat gembira
+elation|kegembiraan
+electrode|elektroda
+elephantine|sangat besar, lamban
+embed|menanamkan
+embodiment|perwujudan
+embody|mewujudkan
+eminence|keunggulan, kemasyhuran
+eminent|terkemuka
+emulate|meniru, menyamai
+emulation|peniruan
+emulsification|pengemulsian
+emulsifier|pengemulsi
+emulsify|mengemulsikan
+encompass|mencakup
+encumber|membebani
+encumbrance|beban
+enduringly|secara abadi
+enthuse|bersemangat
+ephemerality|kefanaan
+epoxy|epoksi
+equable|tenang, stabil
+etch|mengukir, menggores
+etching|etsa
+euphemistic|eufemistis
+euphemistically|secara eufemistis
+euphoric|sangat gembira
+euphorically|dengan sangat gembira
+evokingly|secara menggugah
+exalted|tinggi, mulia
+exaltedly|dengan mulia
+exorcist|pengusir setan
+extant|masih ada
+exude|memancarkan
+fabled|legendaris
+fabricate|mengarang, membuat
+fabrication|rekayasa, kebohongan
+fabulate|mengarang cerita
+fabulation|karangan khayal
+facsimile|salinan, faksimile
+fallacy|kekeliruan
+farcical|konyol
+feign|berpura-pura
+ferocity|keganasan
+fete|pesta, perayaan
+figuratively|secara kiasan
+flagging|melemah
+flatout|-
+flightiness|ketidakstabilan
+flighty|plin-plan
+flit|melayang cepat
+floodgates|pintu air
+fluctuate|berfluktuasi
+fluctuation|fluktuasi
+forfeiture|penyitaan
+forlorn|merana, sedih
+forlornly|dengan sedih
+formidably|secara mengesankan
+fractious|rewel, suka bertengkar
+frolic|bermain riang
+fruition|terwujudnya
+gale|badai
+gambit|langkah strategis
+gauche|canggung
+genomic|genomik
+genomically|secara genomik
+glitz|kemewahan mencolok
+glitzy|gemerlap
+glory in|membanggakan
+gravitate|tertarik ke arah
+gravitational|gravitasi
+gravitationally|secara gravitasi
+grievance|keluhan
+habitation|tempat tinggal
+hamper|menghambat
+haphazard|sembarangan
+haphazardly|secara asal-asalan
+happenstance|kebetulan
+haughtily|dengan angkuh
+haughty|angkuh
+hauntingly|secara menghantui
+headmistress|kepala sekolah (wanita)
+helm|kemudi, pimpinan
+hermetic|kedap udara
+hinder|menghalangi
+hindsight|pandangan ke belakang
+histrionic|berlebihan, teatrikal
+histrionically|secara berlebihan
+hitch|mengaitkan, menumpang
+hoist|mengerek
+homestead|rumah dan tanah pertanian
+hotelier|pengusaha hotel
+huddle|berkerumun
+hull|lambung kapal
+hypnotherapy|hipnoterapi
+hypothesize|berhipotesis
+hypothetical|hipotetis
+hysterical|histeris
+hysterically|secara histeris
+idiomatic|idiomatis
+idiomatically|secara idiomatis
+idiosyncrasy|kekhasan
+idiosyncratic|khas, aneh
+ignominious|memalukan
+ignominiously|dengan memalukan
+impeccable|sempurna, tanpa cela
+impeccably|dengan sempurna
+imperceptible|tak terlihat
+imperceptibly|secara tak kentara
+impresario|impresario, promotor
+impressionistic|impresionistis
+impressionistically|secara impresionistis
+improvisational|improvisasi
+inartistic|tidak artistik
+inchoate|belum matang
+inchoately|secara belum matang
+incipient|baru mulai
+incise|menoreh
+incongruity|ketidakcocokan
+incongruous|tidak sesuai
+incongruously|secara janggal
+indignantly|dengan marah
+indiscrete|-
+indiscretion|tindakan sembrono
+indolence|kemalasan
+indolent|malas
+indolently|dengan malas
+induce|menyebabkan, membujuk
+inducement|bujukan, insentif
+indulgence|pemanjaan, kesenangan
+indulgently|dengan memanjakan
+inexorability|ketakterelakan
+inexorable|tak terelakkan
+inexorably|secara tak terelakkan
+infallibility|ketidakmungkinan salah
+infallible|tidak mungkin salah
+infallibly|tanpa pernah salah
+infernally|sangat (menjengkelkan)
+ingenuous|lugu
+ingenuously|dengan lugu
+ingrate|orang tak tahu terima kasih
+ingratiate|mengambil hati
+ingratiating|menjilat
+ingratiatingly|dengan menjilat
+innuendo|sindiran
+inscrutable|sulit dipahami
+instantaneous|seketika
+instantaneously|seketika itu juga
+insular|picik, tertutup
+interlocking|saling mengunci
+interlude|selingan
+interrogate|menginterogasi
+interrogative|bersifat bertanya
+interrogatively|dengan nada bertanya
+intersperse|menyelang-nyelingi
+interweave|menjalin
+intrinsic|hakiki, intrinsik
+intrinsically|pada hakikatnya
+ironic|ironis
+irrelevancy|ketidakrelevanan
+irrevocable|tidak dapat dibatalkan
+irrevocably|secara permanen
+jarring|mengganggu, sumbang
+kinetic|kinetik
+kinetically|secara kinetik
+knack|kepandaian, bakat
+lament|meratapi
+lamentation|ratapan
+laryngitis|radang tenggorokan
+lassitude|kelesuan
+laud|memuji
+laudatory|bersifat memuji
+leaven|meragi, menyemarakkan
+leavening|ragi, pengembang
+liaise|berkoordinasi
+locomotion|gerak, perpindahan
+loiter|berkeliaran
+lurid|mencolok, sensasional
+luridly|secara sensasional
+lyrical|liris
+lyrically|secara liris
+lyricist|penulis lirik
+maelstrom|pusaran, kekacauan
+magnanimity|kemurahan hati
+magnanimous|murah hati
+magnanimously|dengan murah hati
+magnate|raja bisnis
+malice|niat jahat
+maliciously|dengan niat jahat
+malleability|kelenturan
+malleable|mudah dibentuk
+mangle|merusak, mencabik
+mariner|pelaut
+materialism|materialisme
+materialization|perwujudan
+materialize|terwujud, muncul
+maverick|pembangkang, orang independen
+meager|sedikit, minim
+mediate|menengahi
+mediocrity|kesedang-sedangan
+melodious|merdu
+melodiously|dengan merdu
+menace|ancaman
+menacing|mengancam
+menacingly|dengan mengancam
+menial|kasar, rendahan
+mercantile|perdagangan
+merit|jasa, layak mendapat
+mesmeric|memukau
+metalled|beraspal, berbatu
+meteorological|meteorologis
+methodological|metodologis
+methodologically|secara metodologis
+meticulously|dengan teliti
+mien|raut, sikap
+minefield|ladang ranjau
+minster|-
+misdemeanor|pelanggaran ringan
+modernism|modernisme
+monastic|biara, kebiaraan
+moor|padang rumput liar
+mottled|berbintik-bintik
+mull over|merenungkan
+mundanity|kebiasaan sehari-hari
+munificence|kedermawanan
+muscle-bound|berotot kaku
+mutinous|memberontak
+mutinously|dengan memberontak
+mystique|aura misterius
+nascent|baru muncul
+neophyte|pemula
+nigh|dekat, hampir
+nonchalant|acuh tak acuh, santai
+nonchalantly|dengan santai
+nostalgia|nostalgia
+nostalgic|nostalgia, rindu masa lalu
+nostalgically|dengan penuh nostalgia
+notoriety|keburukan nama
+notoriously|terkenal buruk
+oblique|miring, tidak langsung
+octogenarian|orang berusia 80-an
+opaque|buram, tidak jelas
+opulence|kemewahan
+opulent|mewah
+opulently|dengan mewah
+ornate|penuh hiasan
+ostensible|tampaknya, katanya
+ostensibly|kelihatannya
+outmoded|ketinggalan zaman
+overlay|melapisi
+painstaking|sangat teliti
+painstakingly|dengan sangat teliti
+palatable|enak, dapat diterima
+palate|langit-langit mulut, selera
+paradoxical|paradoksal
+paradoxically|secara paradoks
+paralyzingly|secara melumpuhkan
+parameter|parameter
+paramount|terpenting
+parasitic|parasit
+parochial|picik, sempit
+patchily|tidak merata
+patchy|tidak merata
+patronize|merendahkan, berlangganan
+patronizing|merendahkan
+patronizingly|dengan merendahkan
+pedestal|alas, tumpuan
+pervasive|menyebar luas
+pervasiveness|keberadaan yang meluas
+perverse|menyimpang, keras kepala
+perversity|kesesatan, sifat keras kepala
+philanthropic|dermawan
+philanthropically|secara dermawan
+philanthropist|dermawan, filantropis
+philistine|orang tak berbudaya
+physiologically|secara fisiologis
+plumage|bulu burung
+plume|bulu, kepulan
+plutocrat|plutokrat
+polysyllabic|bersuku banyak
+ponderously|dengan lamban
+porten|-
+portraiture|seni potret
+posit|mengajukan dalil
+posterity|generasi mendatang
+postural|postur
+posturing|sikap berpura-pura
+precocious|cepat matang
+precociously|secara dewasa sebelum waktunya
+preconception|prasangka
+predilection|kegemaran
+preeminent|paling unggul
+preoccupation|keasyikan, kekhawatiran
+prescriptive|bersifat mengatur
+presentational|penyajian
+preservationist|pelestari
+pressurize|menekan, memberi tekanan
+presuppose|mengandaikan
+presupposition|praanggapan
+primeval|purba
+prise|mencungkil
+prissy|rewel, sok sopan
+procedural|prosedural
+prolong|memperpanjang
+promenade|jalan-jalan, tempat berjalan
+promotable|layak dipromosikan
+proportionally|secara proporsional
+proposition|usulan, dalil
+proprietary|hak milik
+proprietorial|bersikap seperti pemilik
+proscribe|melarang
+proscription|larangan
+protrude|menonjol
+protrusion|tonjolan
+proverbial|seperti pepatah, terkenal
+provincial|provinsi, kampungan
+proximal|proksimal, dekat
+prurience|kecabulan
+prurient|cabul
+punitive|bersifat menghukum
+punitively|secara menghukum
+puritanical|sangat kolot
+pyre|tumpukan kayu pembakaran
+qualitative|kualitatif
+qualm|keraguan
+rapture|kegembiraan luar biasa
+rapturous|sangat gembira
+rapturously|dengan sangat gembira
+ravish|memikat
+rebound|memantul, bangkit kembali
+recluse|pertapa, penyendiri
+reclusive|suka menyendiri
+reconcile|mendamaikan, menyelaraskan
+recourse|jalan keluar
+recuperate|memulihkan diri
+recuperation|pemulihan
+recuperative|bersifat memulihkan
+redundantly|secara berlebihan
+regulatory|regulasi, pengaturan
+reissue|menerbitkan ulang
+relegate|menurunkan, menyingkirkan
+remit|mengirim (uang)
+remonstrance|protes
+remonstrate|memprotes
+remorseful|menyesal
+repose|istirahat
+reproach|mencela
+reptilian|seperti reptil
+requisition|permintaan resmi
+residual|sisa
+resound|bergema
+resounding|bergema, gemilang
+resoundingly|dengan gemilang
+resuscitate|menyadarkan kembali
+resuscitation|resusitasi
+revelatory|mengungkapkan
+reverb|gema
+reverberate|bergema
+reverberation|gema
+revile|mencerca
+revulsion|rasa jijik
+rhetorically|secara retoris
+rickety|reyot
+rife|merajalela
+rift|keretakan, perpecahan
+romp|bermain riang
+romper|baju terusan anak
+ruminate|merenung
+ruminative|termenung
+salivary|air liur
+sandwiched|terjepit
+scavenger|pemulung, hewan pemakan bangkai
+scholarly|ilmiah
+secularly|secara sekuler
+seedy|kumuh
+seismic|seismik, dahsyat
+selectivity|selektivitas
+self-aggrandizement|pembesaran diri
+shamble|berjalan terseret
+sheaf|berkas, ikatan
+shimmer|berkilauan
+shoal|kawanan ikan, beting
+side-step|menghindari
+singe|menghanguskan sedikit
+skew|memiringkan, membelokkan
+slab|lempengan
+slither|melata
+smattering|sedikit pengetahuan
+snippet|potongan kecil
+snobbery|keangkuhan
+solicit|meminta, memohon
+soliloquize|bermonolog
+solipsism|solipsisme
+solitariness|kesendirian
+spatially|secara ruang
+spire|menara runcing
+spontaneity|spontanitas
+spuriously|secara palsu
+squint|menyipitkan mata
+squirm|menggeliat
+squirmy|gelisah
+standing|kedudukan
+sterility|kemandulan, kesterilan
+stipulate|menetapkan
+stipulation|ketentuan
+stratosphere|stratosfer
+stringent|ketat
+stringently|secara ketat
+stultify|mematikan semangat
+stultifyingly|secara membosankan
+subsidize|menyubsidi
+subsidy|subsidi
+subsist|bertahan hidup
+subsistence|nafkah minimum
+substantiate|membuktikan
+succumb|menyerah
+suffuse|meliputi, menyebar
+sulphur|belerang
+sulphuric|sulfat
+summarily|seketika, tanpa proses
+superfluous|berlebihan
+superfluously|secara berlebihan
+surrealist|surealis
+surreptitious|diam-diam
+surreptitiously|secara diam-diam
+swivel|berputar
+tacit|diam-diam, tersirat
+tacitly|secara tersirat
+taciturn|pendiam
+taciturnity|sifat pendiam
+tactical|taktis
+tactically|secara taktis
+tantalize|menggoda
+tantalizingly|secara menggoda
+taste-maker|penentu tren
+teem|penuh, melimpah
+telescopic|teleskopik
+telescopically|secara teleskopik
+tenaciously|dengan gigih
+testimonial|testimoni
+tetchy|mudah tersinggung
+thicket|semak belukar
+timidity|sifat pemalu
+topographical|topografis
+topographically|secara topografis
+topple|menggulingkan
+torrential|sangat deras
+totemic|totem, simbolis
+totter|terhuyung-huyung
+tranquilize|menenangkan
+transmitter|pemancar
+treacherous|berbahaya, khianat
+treacherously|secara berbahaya
+treachery|pengkhianatan
+trifle|hal sepele
+truism|kebenaran umum
+turret|menara kecil
+unadulterated|murni
+undemonstrative|tidak ekspresif
+undemonstratively|tanpa menunjukkan perasaan
+undiminishing|tidak berkurang
+unencumbered|tanpa beban
+unequivocal|tegas, jelas
+unequivocally|dengan tegas
+unexceptional|biasa saja
+unexceptionally|secara biasa
+unexcused|tanpa izin
+unfeasible|tidak layak
+unfeasibly|secara tidak masuk akal
+unharried|tidak terburu-buru
+unmediated|langsung
+unnerve|membuat gugup
+unnerving|meresahkan
+unnervingly|secara meresahkan
+unobtrusive|tidak mencolok
+unobtrusively|dengan tidak mencolok
+unobtrusiveness|ketidakmencolokan
+unpromising|tidak menjanjikan
+unravel|mengurai, terurai
+unsurpassed|tak tertandingi
+unsuspected|tak terduga
+utilitarian|praktis, utilitarian
+utilization|pemanfaatan
+vandal|perusak
+vandalize|merusak
+venomous|berbisa
+venomously|dengan penuh dendam
+verily|sungguh
+verisimilitude|kemiripan dengan kenyataan
+veritable|sungguh-sungguh
+vermin|hama
+vestigial|tersisa, rudimenter
+vestigially|secara tersisa
+vicinity|sekitar
+vindicate|membenarkan
+vindication|pembenaran
+virginal|murni
+virtuosity|keahlian luar biasa
+virtuoso|maestro
+vis-a-vis|terhadap, dibandingkan dengan
+vocational|kejuruan
+voracity|kerakusan
+vortex|pusaran
+wallow|berkubang, larut dalam
+wane|memudar
+wayward|bandel
+whir|berdesing
+whirlwind|angin puyuh
+wholly|sepenuhnya
+wistful|sendu
+wistfully|dengan sendu
+wordage|jumlah kata
+wordsmith|ahli kata-kata
+wrack|menyiksa
+zoologist|ahli zoologi
+violet|ungu, bunga violet

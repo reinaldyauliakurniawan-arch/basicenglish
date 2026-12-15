@@ -1,4 +1,4 @@
-"""Builds data/<level>-vocab.json from CEFR-J + FreeDict eng-ind + Tatoeba.
+"""Builds data/<level>-vocab.json from CEFR-J (A1-B2) + Octanove (C1-C2) + FreeDict eng-ind + Tatoeba.
 Run: python tools/build_vocab.py   (needs tools/raw/ files, see README)"""
 import bz2, csv, json, re, xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -10,7 +10,7 @@ NS = {"t": "http://www.tei-c.org/ns/1.0"}
 POS_MAP = {"noun": "noun", "verb": "verb", "adjective": "adj", "adverb": "adv", "preposition": "prep",
            "pronoun": "pron", "conjunction": "conj", "determiner": "det", "interjection": "interj",
            "number": "num", "modal auxiliary": "verb", "be-verb": "verb", "do-verb": "verb",
-           "have-verb": "verb", "infinitive-to": "prep"}
+           "have-verb": "verb", "infinitive-to": "prep", "vern": "verb"}
 
 # FreeDict: word -> pos -> [translations]
 dic = defaultdict(lambda: defaultdict(list))
@@ -42,11 +42,12 @@ def translate(word, pos):
             seen.add(t.lower()); out.append(t)
     return ", ".join(out[:3]) or None
 
-# CEFR-J: keep lowest level per headword, merge pos
-LEVELS = ["A1", "A2", "B1", "B2"]
+# CEFR-J + Octanove: keep lowest level per headword, merge pos
+LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
 words = {}
-for r in csv.DictReader(open(RAW / "cefrj.csv", encoding="utf-8")):
-    if r["CEFR"] not in LEVELS:
+for r in [*csv.DictReader(open(RAW / "cefrj.csv", encoding="utf-8")),
+          *csv.DictReader(open(RAW / "octanove-c1c2.csv", encoding="utf-8"))]:
+    if r["CEFR"] not in LEVELS or not r["headword"].strip():
         continue
     head = r["headword"].split("/")[0].strip()
     pos = POS_MAP.get(r["pos"].strip(), r["pos"].strip())
