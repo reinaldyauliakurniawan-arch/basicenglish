@@ -23,7 +23,7 @@ Catatan:
 
 ## Update otomatis dari GitHub
 
-Setiap kali ada push ke `main`, GitHub Actions (`.github/workflows/deploy.yml`) meng-upload file yang berubah ke `htdocs` lewat FTP. Setup sekali saja:
+Setiap kali ada push ke `main`, GitHub Actions (`.github/workflows/deploy.yml`) meng-upload file yang berubah ke folder `basicenglish.site.je/htdocs` lewat FTP (ubah `server-dir` di workflow kalau domainnya ganti). Setup sekali saja:
 
 1. Di InfinityFree, buka **Control Panel → FTP Details** dan catat *FTP Hostname* (misalnya `ftpupload.net`), *FTP Username* (`if0_...`), dan *FTP Password*.
 2. Di GitHub, buka repo lalu **Settings → Secrets and variables → Actions → New repository secret**. Buat tiga secret: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`.
