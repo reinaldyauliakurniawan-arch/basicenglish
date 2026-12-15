@@ -124,8 +124,8 @@ async function renderModes() {
   view.innerHTML = `
     <h1>${exam ? "Ujian" : "Hafalan"}</h1>
     <p class="lead">${exam
-      ? `${EXAM_SIZE} soal pilihan ganda. Lulus kalau skor ${PASS}% atau lebih.`
-      : "Geser kartu ke kiri kalau sudah hafal, ke kanan kalau belum. Ketuk kartu untuk lihat arti."}</p>
+      ? `${EXAM_SIZE} soal pilihan ganda. Kamu lulus kalau skornya ${PASS}% atau lebih.`
+      : "Ketuk kartu untuk melihat arti. Geser ke kiri kalau sudah hafal, ke kanan kalau belum."}</p>
     ${levelSeg()}
     <div class="cards" id="mode-cards"><div class="spinner" role="status" aria-label="Memuat"></div></div>`;
   bindSeg();
@@ -145,12 +145,12 @@ async function renderModes() {
       <h2>${TYPES[type]} ${lvl}</h2>
       ${exam
         ? `<div class="stat"><b>${best == null ? "–" : best + "%"}</b><span>skor terbaik</span></div>
-           <p>${best >= PASS ? `<span class="tag">Lulus</span>` : best == null ? "Belum pernah ujian." : `Butuh ${PASS}% untuk lulus.`}</p>
+           <p>${best >= PASS ? `<span class="tag">Lulus</span>` : best == null ? "Kamu belum pernah ikut ujian ini." : `Perlu skor ${PASS}% untuk lulus.`}</p>
            <div style="height:16px"></div>
            <button class="btn" data-start="${type}">Mulai ujian</button>`
         : `<div class="stat"><b>${st.mastered.toLocaleString("id")}</b><span>dari ${st.total.toLocaleString("id")} hafal</span></div>
            <div class="bar" aria-hidden="true"><i style="width:${pct}%"></i></div>
-           <p style="margin:-4px 0 16px">Sesi berikutnya: ${sessionSize(st)} kartu${st.due ? ` (${Math.min(st.due, SESSION)} diulang)` : ""}. Materi dibuka sedikit demi sedikit supaya nempel.</p>
+           <p style="margin:-4px 0 16px">Sesi berikutnya: ${sessionSize(st)} kartu${st.due ? `, termasuk ${Math.min(st.due, SESSION)} kartu ulangan` : ""}. Kartu baru ditambahkan sedikit demi sedikit agar lebih mudah diingat.</p>
            <button class="btn" data-start="${type}">${st.due ? `Ulangi ${Math.min(st.due, SESSION)} kartu` : "Mulai hafalan"}</button>
            ${st.total > st.unseen ? `<button class="btn ghost" data-cards="${type}" style="margin-top:10px">Kartu saya (${(st.total - st.unseen).toLocaleString("id")})</button>` : ""}`}
     </section>`;
@@ -170,8 +170,8 @@ async function showCards(lvl, type) {
   $("#sheet-meter").style.width = `${(mastered / seen.length) * 100}%`;
   $("#sheet-count").textContent = `${mastered}/${seen.length}`; // hafal / dipelajari, same short form as the session counter
   $("#sheet-body").innerHTML = `
-    <button class="btn" id="practice">Latih ulang ${Math.min(SESSION, seen.length)} kartu acak</button>
-    <p class="small" style="margin:8px 4px 16px">Latihan ini tidak mengubah jadwal kartu yang kamu jawab Hafal. Yang kamu jawab Belum akan muncul lagi di sesi hafalan berikutnya.</p>
+    <button class="btn" id="practice">Latih ulang ${Math.min(SESSION, seen.length)} kartu</button>
+    <p class="small" style="margin:8px 4px 16px">Latihan ini bebas dan tidak mengubah jadwal hafalanmu. Kartu yang kamu tandai Belum akan diulang lagi di sesi hafalan berikutnya.</p>
     <ul class="mycards">${seen.map(([it, c]) => `<li><div><b>${esc(it.en)}</b><span>${esc(it.id)}</span></div>
       ${c[0] >= 4 ? `<span class="tag">Hafal</span>` : `<span class="tag soft">Belajar</span>`}</li>`).join("")}</ul>`;
   $("#practice").onclick = () => startSession(lvl, type, seen.map(([it]) => it));
@@ -193,7 +193,7 @@ function renderProgress() {
     <p class="lead">Belajar sedikit tiap hari lebih ampuh daripada banyak sekaligus.</p>
     <section class="card streak">
       <div class="flame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2s5 4.6 5 10a5 5 0 0 1-10 0c0-2 1-3.5 1-3.5S8.5 11 10 11c0-4 2-9 2-9zm0 20a7 7 0 0 0 7-7c0-1.2-.2-2.3-.6-3.3A7 7 0 0 1 5 15a7 7 0 0 0 7 7z"/></svg></div>
-      <div><b>${n} hari</b><span class="small">${n ? "berturut-turut. Pertahankan!" : "Mulai sesi hari ini untuk memulai streak."}</span></div>
+      <div><b>${n} hari</b><span class="small">${n ? "berturut-turut. Pertahankan!" : "Selesaikan satu sesi hari ini untuk memulai streak."}</span></div>
     </section>
     <p class="section-label">Per level</p>
     <section class="card"><table>
@@ -276,7 +276,7 @@ async function startSession(lvl, type, practice) {
 
   if (!total) {
     setMeter(0, 1);
-    body.innerHTML = `<div class="result"><h3>Semua sudah dipelajari</h3><p>Tidak ada kartu yang perlu diulang hari ini. Kembali besok, atau coba ujiannya.</p>
+    body.innerHTML = `<div class="result"><h3>Semua sudah dipelajari</h3><p>Tidak ada kartu yang perlu diulang hari ini. Kembali lagi besok, atau coba ujian level ini.</p>
       <div class="btns"><button class="btn" id="s-done">Selesai</button></div></div>`;
     $("#s-done").onclick = closeSheet;
     return;
@@ -299,7 +299,7 @@ async function startSession(lvl, type, practice) {
     body.innerHTML = `<div class="result">
       <div class="ring" style="--p:100"><b>${known}</b></div>
       <h3>Sesi selesai</h3>
-      <p>${known} kartu hafal${again ? `, ${again} kali diulang` : ""}. Kartu akan muncul lagi sesuai jadwal.</p>
+      <p>${known} kartu hafal${again ? `, ${again} kali menjawab Belum` : ""}. ${practice ? "Jadwal hafalanmu tidak berubah." : "Kartu-kartu ini akan muncul lagi sesuai jadwal."}</p>
       <div class="btns"><button class="btn" id="s-more">${practice ? "Latih lagi" : "Lanjut sesi baru"}</button><button class="btn ghost" id="s-done">Selesai</button></div></div>`;
     $("#s-more").onclick = () => startSession(lvl, type, practice);
     $("#s-done").onclick = closeSheet;
@@ -317,7 +317,7 @@ async function startSession(lvl, type, practice) {
             <div class="face front">
               <div class="word">${esc(item.en)}</div>
               ${item.pos ? `<div class="pos">${esc(item.pos)}</div>` : ""}
-              <div class="hint">Ketuk untuk lihat arti</div>
+              <div class="hint">Ketuk untuk melihat arti</div>
             </div>
             <div class="face back" aria-live="polite">
               <div class="word" style="font-size:1.25rem">${esc(item.en)}</div>
@@ -473,7 +473,7 @@ async function startExam(lvl, type) {
     });
     if (ok) score++; else wrong.push(q);
     $("#next").innerHTML = `<p class="msg ${ok ? "" : "err"}" style="margin-bottom:12px;font-weight:700" role="status">
-      ${ok ? "Benar!" : `Kurang tepat. Jawabannya: ${esc(q.answer)}`}</p>
+      ${ok ? "Benar!" : `Kurang tepat. Jawaban yang benar: ${esc(q.answer)}`}</p>
       <button class="btn" id="go">${i + 1 < qs.length ? "Lanjut" : "Lihat hasil"}</button>`;
     const go = () => { i++; i < qs.length ? show() : result(); };
     $("#go").onclick = go;
@@ -496,7 +496,7 @@ async function startExam(lvl, type) {
     body.innerHTML = `<div class="result">
       <div class="ring" style="--p:${pct};--ring:${pass ? "var(--brand)" : "var(--bad)"}"><b>${pct}%</b></div>
       <h3>${pass ? "Lulus!" : "Belum lulus"}</h3>
-      <p>${score} dari ${qs.length} benar.${pass ? "" : ` Butuh ${PASS}% untuk lulus.`}${prev != null && pct > prev ? " Skor terbaik baru!" : ""}</p>
+      <p>${score} dari ${qs.length} benar.${pass ? "" : ` Perlu ${PASS}% untuk lulus.`}${prev != null && pct > prev ? " Skor terbaik baru!" : ""}</p>
       <div class="btns"><button class="btn" id="e-again">Ujian lagi</button><button class="btn ghost" id="e-done">Selesai</button></div>
       ${wrong.length ? `<div class="review"><p class="section-label">Yang perlu dipelajari lagi</p><ul>${wrong.map((q) =>
         `<li><b>${esc(q.it.en)}</b><span>${esc(q.it.id)}</span></li>`).join("")}</ul></div>` : ""}
@@ -539,7 +539,7 @@ async function pull() {
     await push();
   } catch (e) {
     if (e.status === 401) { user = null; syncState = ""; }
-    else syncState = "Gagal memuat progres dari akun. Coba muat ulang halaman.";
+    else syncState = "Progres dari akun gagal dimuat. Coba muat ulang halaman.";
   }
   if (overlay.hidden) render();
 }
@@ -556,7 +556,7 @@ async function push() {
     syncState = "Progres tersimpan di akunmu.";
   } catch (e) {
     if (e.status === 401) { user = null; syncState = "Sesi berakhir. Silakan masuk lagi."; }
-    else syncState = "Gagal menyimpan ke akun. Akan dicoba lagi saat ada perubahan.";
+    else syncState = "Progres belum tersimpan ke akun. Nanti dicoba lagi otomatis.";
   }
   rerenderAccount();
 }
@@ -572,20 +572,20 @@ const AUTH_ERR = {
 function renderAccount() {
   let html = `<h1>Akun</h1>`;
   if (!configured) {
-    html += `<p class="lead">Progres kamu disimpan otomatis di perangkat ini.</p>`;
+    html += `<p class="lead">Progresmu tersimpan otomatis di perangkat ini.</p>`;
   } else if (user) {
-    html += `<p class="lead">Progres kamu tersimpan di akun dan ikut ke HP atau laptop lain tempat kamu masuk.</p>
+    html += `<p class="lead">Progresmu tersimpan di akun, jadi bisa dilanjutkan di HP atau laptop lain setelah kamu masuk.</p>
       <section class="card"><h2>${esc(user)}</h2><p role="status">${esc(syncState)}</p>
         <div style="height:16px"></div><button class="btn ghost" id="logout">Keluar</button></section>`;
   } else {
     const login = authMode === "login";
     html += `<p class="lead">${login
-      ? "Masuk untuk menyimpan progres ke akun dan membukanya di perangkat lain. Tanpa akun pun kamu tetap bisa belajar."
-      : "Buat akun gratis. Progres yang sudah ada di perangkat ini ikut tersimpan ke akunmu."}</p>
+      ? "Masuk supaya progresmu tersimpan di akun dan bisa dilanjutkan di perangkat lain. Tanpa akun pun kamu tetap bisa belajar."
+      : "Buat akun gratis. Progres yang sudah ada di perangkat ini akan ikut dipindahkan ke akunmu."}</p>
       <section class="card"><form id="auth" novalidate>
         <label>Email<input type="email" name="email" autocomplete="email" required></label>
         <label>Password<input type="password" name="password" minlength="6" required autocomplete="${login ? "current-password" : "new-password"}"></label>
-        ${login ? "" : `<p class="small" style="margin:0">Simpan password-mu baik-baik. Belum ada fitur reset password lewat email.</p>`}
+        ${login ? "" : `<p class="small" style="margin:0">Ingat baik-baik password-mu. Saat ini password belum bisa direset lewat email.</p>`}
         <p class="msg err" id="auth-msg" role="alert">${esc(syncState)}</p>
         <button class="btn" type="submit">${login ? "Masuk" : "Daftar"}</button>
       </form>
@@ -626,7 +626,7 @@ function renderAccount() {
       pull(); // merges this device's guest progress into the account
     } catch (err) {
       btn.disabled = false;
-      msg.textContent = AUTH_ERR[err.code] || "Terjadi kesalahan. Coba lagi sebentar lagi.";
+      msg.textContent = AUTH_ERR[err.code] || "Ada gangguan di server. Coba beberapa saat lagi.";
     }
   });
 }
