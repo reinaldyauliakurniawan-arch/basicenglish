@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Basic English by Just Speak</title>
 <meta name="description" content="Belajar kosakata dan frasa bahasa Inggris level A1 sampai B2, gratis.">
-<meta name="theme-color" content="#f2f4f3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0f0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f4f3">
+<!-- set the theme before first paint so a dark choice never flashes white -->
+<script>document.documentElement.dataset.theme = ((t) => t === "light" || t === "dark" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")(localStorage.getItem("basic-english:theme"));</script>
 <link rel="icon" href="assets/logomark.png">
 <link rel="apple-touch-icon" href="assets/logomark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,10 +17,10 @@
 </head>
 <body>
 <header class="top">
-  <picture class="brand">
-    <source srcset="assets/logo-just-speak-white.png" media="(prefers-color-scheme: dark)">
-    <img src="assets/logo-just-speak.png" alt="Just Speak" width="118" height="40">
-  </picture>
+  <span class="brand">
+    <img class="logo-light" src="assets/logo-just-speak.png" alt="Just Speak" width="118" height="40">
+    <img class="logo-dark" src="assets/logo-just-speak-white.png" alt="Just Speak" width="118" height="40">
+  </span>
 </header>
 <!-- outside the header: its backdrop-filter would trap position:fixed -->
 <nav class="tabs" aria-label="Menu utama">

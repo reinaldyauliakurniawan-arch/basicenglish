@@ -14,6 +14,18 @@ const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = (Mat
 const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5);
 const cardKey = (lvl, type, item) => `${lvl}|${type}|${item.en}`;
 
+/* ---------------- theme ---------------- */
+// per device, not synced: someone may want dark on the phone and light on the laptop
+const THEME_KEY = "basic-english:theme", darkMQ = matchMedia("(prefers-color-scheme: dark)");
+const themePref = () => localStorage.getItem(THEME_KEY) || "auto";
+function applyTheme() {
+  const t = themePref(), dark = t === "dark" || (t === "auto" && darkMQ.matches);
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  $('meta[name="theme-color"]').content = dark ? "#0b0f0e" : "#f2f4f3";
+}
+darkMQ.addEventListener("change", applyTheme);
+applyTheme();
+
 /* ---------------- state ---------------- */
 const blank = () => ({ cards: {}, best: {}, hist: [], streak: { d: 0, n: 0 }, lvl: "A1" });
 let S = load();
@@ -554,6 +566,9 @@ function renderAccount() {
       <button class="link" data-mode="${login ? "register" : "login"}">${login ? "Belum punya akun? Daftar" : "Sudah punya akun? Masuk"}</button>
       </section>`;
   }
+  html += `<p class="section-label">Tampilan</p>
+    <div class="seg" role="group" aria-label="Tema">${[["auto", "Otomatis"], ["light", "Terang"], ["dark", "Gelap"]].map(([v, l]) =>
+      `<button data-theme-pick="${v}" aria-pressed="${themePref() === v}">${l}</button>`).join("")}</div>`;
   html += `<p class="section-label">Tentang</p>
     <section class="card small">
       <p><b>Basic English by Just Speak</b>: belajar kosakata dan frasa bahasa Inggris level A1–B2, gratis.</p>
@@ -564,6 +579,10 @@ function renderAccount() {
     </section>`;
   view.innerHTML = html;
 
+  view.querySelectorAll("[data-theme-pick]").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.themePick === "auto") localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, b.dataset.themePick);
+    applyTheme(); render();
+  }));
   view.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => { authMode = b.dataset.mode; syncState = ""; render(); }));
   $("#logout")?.addEventListener("click", async (e) => {
     e.target.disabled = true;
