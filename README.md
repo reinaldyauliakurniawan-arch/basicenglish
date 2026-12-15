@@ -12,7 +12,7 @@ Isi: 6.840 kosakata dan 968 frasa.
 4. Salin `config.sample.php` jadi `config.php`, lalu isi empat nilai tadi.
 5. Buka **File Manager** (atau FTP), masuk ke folder `htdocs`, lalu unggah:
    ```
-   index.html  style.css  app.js  api.php  config.php  assets/  data/
+   .htaccess  index.html  style.css  app.js  api.php  config.php  schema.sql  assets/  data/
    ```
 6. Buka alamat situsmu. Tab **Akun** sekarang menampilkan form Masuk/Daftar.
 
