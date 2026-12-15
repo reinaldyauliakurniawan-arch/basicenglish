@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic English by Just Speak</title>
+<meta name="description" content="Belajar kosakata dan frasa bahasa Inggris level A1 sampai B2, gratis.">
+<meta name="theme-color" content="#f2f4f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f0e" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/logomark.png">
+<link rel="apple-touch-icon" href="assets/logomark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <picture class="brand">
+    <source srcset="assets/logo-just-speak-white.png" media="(prefers-color-scheme: dark)">
+    <img src="assets/logo-just-speak.png" alt="Just Speak" width="118" height="40">
+  </picture>
+</header>
+<!-- outside the header: its backdrop-filter would trap position:fixed -->
+<nav class="tabs" aria-label="Menu utama">
+    <button data-tab="learn" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13z"/></svg><span>Hafalan</span></button>
+    <button data-tab="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm2.3 10.3-1.4 1.4L10 17.8l6.1-6.1-1.4-1.4-4.7 4.7z"/></svg><span>Ujian</span></button>
+    <button data-tab="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h4v10zm6 0V4h4v16zm6 0v-7h4v7z"/></svg><span>Progres</span></button>
+    <button data-tab="account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2.5-8 5.5V21h16v-1.5c0-3-3.6-5.5-8-5.5z"/></svg><span>Akun</span></button>
+  </nav>
+
+<main id="view" tabindex="-1"></main>
+
+<div id="overlay" class="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <div class="sheet-bar">
+      <button class="icon-btn" id="sheet-close" aria-label="Tutup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z"/></svg></button>
+      <h2 id="sheet-title"></h2>
+      <span class="sheet-count" id="sheet-count"></span>
+    </div>
+    <div class="meter" aria-hidden="true"><i id="sheet-meter"></i></div>
+    <div id="sheet-body" class="sheet-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

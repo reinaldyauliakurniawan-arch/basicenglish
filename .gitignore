@@ -1,0 +1,6 @@
+tools/raw/*
+!tools/raw/cefrj.csv
+!tools/raw/wikt_id.json
+config.php
+.claude/
+__pycache__/

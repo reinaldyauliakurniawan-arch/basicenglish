@@ -1,0 +1,242 @@
+Good morning|Selamat pagi|Good morning, Mr. Lee!
+Good afternoon|Selamat siang/sore|Good afternoon, everyone.
+Good evening|Selamat malam (saat bertemu)|Good evening, ladies and gentlemen.
+Good night|Selamat tidur/malam (saat berpisah)|Good night, see you tomorrow.
+How are you?|Apa kabar?|Hi, Sarah! How are you?
+I'm fine, thank you|Saya baik, terima kasih|I'm fine, thank you. And you?
+Nice to meet you|Senang bertemu denganmu|Hello, I'm Budi. Nice to meet you.
+See you later|Sampai jumpa nanti|I have to go now. See you later!
+See you tomorrow|Sampai jumpa besok|Bye, Rina. See you tomorrow!
+Goodbye|Selamat tinggal|Goodbye, and thank you for coming.
+Thank you very much|Terima kasih banyak|Thank you very much for your help.
+You're welcome|Sama-sama|"Thanks for the book." "You're welcome."
+Excuse me|Permisi|Excuse me, where is the toilet?
+I'm sorry|Maaf / Saya minta maaf|I'm sorry, I'm late.
+No problem|Tidak masalah|"Can you wait a minute?" "No problem."
+What's your name?|Siapa namamu?|Hi there! What's your name?
+My name is|Nama saya|My name is Andi.
+Where are you from?|Kamu berasal dari mana?|Where are you from? Are you from Bali?
+I'm from|Saya berasal dari|I'm from Surabaya.
+How old are you?|Berapa umurmu?|How old are you, little boy?
+I'm twenty years old|Umur saya dua puluh tahun|I'm twenty years old and I'm a student.
+Where do you live?|Kamu tinggal di mana?|Where do you live now?
+I live in|Saya tinggal di|I live in Jakarta with my family.
+What do you do?|Apa pekerjaanmu?|What do you do? Are you a teacher?
+I'm a student|Saya seorang pelajar|I'm a student at a high school.
+Can you help me?|Bisakah kamu membantu saya?|Excuse me, can you help me?
+Of course|Tentu saja|"Can I sit here?" "Of course."
+I don't know|Saya tidak tahu|Sorry, I don't know the answer.
+I don't understand|Saya tidak mengerti|I don't understand this word.
+Can you repeat that?|Bisakah kamu mengulanginya?|Sorry, can you repeat that?
+Can you speak slowly?|Bisakah kamu bicara pelan-pelan?|My English is not good. Can you speak slowly?
+What does this mean?|Apa artinya ini?|What does this mean in Indonesian?
+How do you say|Bagaimana cara mengatakan|How do you say "buku" in English?
+How do you spell it?|Bagaimana mengejanya?|Your name is nice. How do you spell it?
+Just a moment|Sebentar|Just a moment, please. I'm coming.
+Wait a minute|Tunggu sebentar|Wait a minute! I forgot my bag.
+Come in|Silakan masuk|Come in and sit down, please.
+Sit down, please|Silakan duduk|Hello, Mr. Smith. Sit down, please.
+Have a nice day|Semoga harimu menyenangkan|Thank you, and have a nice day!
+Have fun|Bersenang-senanglah|Have fun at the party!
+Good luck|Semoga berhasil|Good luck with your exam!
+Happy birthday|Selamat ulang tahun|Happy birthday, Dina! Here is your present.
+Congratulations|Selamat (atas keberhasilan)|Congratulations on your new job!
+What time is it?|Jam berapa sekarang?|Excuse me, what time is it?
+It's seven o'clock|Sekarang jam tujuh|It's seven o'clock. Time for breakfast.
+What day is it today?|Hari apa hari ini?|What day is it today? Is it Monday?
+How much is this?|Berapa harga ini?|How much is this shirt?
+How much does it cost?|Berapa harganya?|I like this bag. How much does it cost?
+I'd like|Saya ingin / Saya mau|I'd like a cup of tea, please.
+Can I have|Boleh saya minta|Can I have the menu, please?
+Here you are|Ini dia (saat memberikan sesuatu)|"Can I have some water?" "Here you are."
+That's all|Itu saja|Two coffees, please. That's all.
+Anything else?|Ada lagi?|One burger. Anything else?
+I'm hungry|Saya lapar|I'm hungry. Let's eat.
+I'm thirsty|Saya haus|I'm thirsty. Can I have some water?
+I'm tired|Saya lelah|I'm tired. I want to sleep.
+I'm happy|Saya senang|I'm happy to see you again.
+I'm sad|Saya sedih|I'm sad because my cat is sick.
+I'm cold|Saya kedinginan|Close the window, please. I'm cold.
+I'm hot|Saya kepanasan|I'm hot. Can you turn on the fan?
+I'm bored|Saya bosan|I'm bored. Let's go out.
+I'm busy|Saya sibuk|Sorry, I'm busy right now.
+I'm ready|Saya siap|I'm ready. Let's go!
+I'm late|Saya terlambat|Oh no, I'm late for school!
+I like it|Saya suka itu|This song is great. I like it.
+I don't like it|Saya tidak suka itu|This soup is too salty. I don't like it.
+I love it|Saya sangat suka itu|Thank you for the gift. I love it!
+Me too|Saya juga|"I like pizza." "Me too!"
+Me neither|Saya juga tidak|"I don't like coffee." "Me neither."
+Let's go|Ayo pergi|It's late. Let's go home.
+Let's eat|Ayo makan|Dinner is ready. Let's eat!
+Let's start|Ayo mulai|Is everyone here? OK, let's start.
+Hurry up|Cepatlah|Hurry up! The bus is coming.
+Be careful|Hati-hati|Be careful! The floor is wet.
+Watch out|Awas|Watch out! There's a car!
+Don't worry|Jangan khawatir|Don't worry, everything is OK.
+Take care|Jaga dirimu|Bye, Mom. Take care!
+Get well soon|Semoga lekas sembuh|I heard you are sick. Get well soon!
+Where is the toilet?|Di mana toiletnya?|Excuse me, where is the toilet?
+Go straight|Jalan lurus|Go straight and turn left at the bank.
+Turn left|Belok kiri|Turn left at the traffic lights.
+Turn right|Belok kanan|Turn right at the second street.
+Next to|Di sebelah|The bank is next to the post office.
+In front of|Di depan|I'm waiting in front of the school.
+Behind|Di belakang|The car park is behind the hotel.
+Between|Di antara|The shop is between the bank and the cafe.
+Opposite|Di seberang|The bus stop is opposite the hospital.
+Is it far?|Apakah jauh?|The museum? Is it far from here?
+It's near here|Dekat dari sini|The station? It's near here.
+I'm lost|Saya tersesat|Excuse me, I'm lost. Where is the station?
+Get up|Bangun (dari tidur)|I get up at six every day.
+Wake up|Terbangun / bangun|Wake up! It's time for school.
+Go to bed|Pergi tidur|I usually go to bed at ten.
+Go to school|Pergi ke sekolah|I go to school by bus.
+Go to work|Pergi bekerja|My father goes to work at seven.
+Go home|Pulang ke rumah|It's late. I want to go home.
+Have breakfast|Sarapan|We have breakfast at six thirty.
+Have lunch|Makan siang|Let's have lunch together.
+Have dinner|Makan malam|We have dinner at seven.
+Take a shower|Mandi (pakai shower)|I take a shower every morning.
+Brush your teeth|Menggosok gigi|Brush your teeth before you go to bed.
+Do homework|Mengerjakan PR|I do homework after dinner.
+Watch TV|Menonton TV|My brother likes to watch TV.
+Listen to music|Mendengarkan musik|I listen to music on the bus.
+Play football|Bermain sepak bola|We play football every Sunday.
+Read a book|Membaca buku|I read a book before I sleep.
+Go shopping|Pergi berbelanja|Let's go shopping on Saturday.
+Go swimming|Pergi berenang|We go swimming at the beach.
+Take a photo|Mengambil foto|Can you take a photo of us?
+Make a phone call|Menelepon|I need to make a phone call.
+Clean the room|Membersihkan kamar|Please clean the room before Mom comes home.
+Cook dinner|Memasak makan malam|My sister cooks dinner on Fridays.
+Wash the dishes|Mencuci piring|I wash the dishes after lunch.
+Open the door|Buka pintunya|Can you open the door, please?
+Close the window|Tutup jendelanya|It's cold. Please close the window.
+Turn on the light|Nyalakan lampunya|It's dark. Turn on the light, please.
+Turn off the TV|Matikan TV-nya|Turn off the TV and do your homework.
+Open your books|Buka buku kalian|Open your books to page ten.
+Look at the board|Lihat ke papan tulis|Everyone, look at the board, please.
+Listen carefully|Dengarkan baik-baik|Listen carefully to the story.
+Raise your hand|Angkat tanganmu|Raise your hand if you know the answer.
+May I come in?|Boleh saya masuk?|Excuse me, may I come in?
+May I go to the toilet?|Boleh saya ke toilet?|Teacher, may I go to the toilet?
+What's the weather like?|Bagaimana cuacanya?|What's the weather like in Bandung?
+It's sunny|Cuacanya cerah|It's sunny today. Let's go to the park.
+It's raining|Sedang hujan|Take an umbrella. It's raining.
+It's hot today|Hari ini panas|It's hot today. I want ice cream.
+It's cold today|Hari ini dingin|Wear a jacket. It's cold today.
+I have a headache|Saya sakit kepala|I can't study. I have a headache.
+I have a cold|Saya pilek|I have a cold, so I'm staying home.
+I feel sick|Saya merasa tidak enak badan|I feel sick. I want to go home.
+How many|Berapa banyak (benda yang bisa dihitung)|How many brothers do you have?
+How much|Berapa banyak (benda tak terhitung)|How much water do you drink?
+There is|Ada (tunggal)|There is a cat under the table.
+There are|Ada (jamak)|There are thirty students in my class.
+I have got|Saya punya|I have got two sisters.
+Do you have|Apakah kamu punya|Do you have a pen?
+Do you like|Apakah kamu suka|Do you like chocolate?
+Can you|Bisakah kamu|Can you swim?
+I can|Saya bisa|I can ride a bike.
+I can't|Saya tidak bisa|I can't speak French.
+What's this?|Apa ini?|What's this? Is it a toy?
+Who is that?|Siapa itu?|Who is that girl with the red bag?
+Whose bag is this?|Tas siapa ini?|Whose bag is this? Is it yours?
+Which one?|Yang mana?|"Give me the book." "Which one?"
+Why not?|Kenapa tidak? / Boleh juga|"Let's go to the beach." "Why not?"
+That's right|Itu benar|"Is it Tuesday today?" "That's right."
+That's wrong|Itu salah|Two plus two is five? That's wrong.
+That's great|Bagus sekali|You passed the test? That's great!
+That's too bad|Sayang sekali|You lost your phone? That's too bad.
+Really?|Benarkah?|"I have ten cats." "Really?"
+Of course not|Tentu saja tidak|"Are you angry?" "Of course not."
+I think so|Saya rasa begitu|"Is she at home?" "I think so."
+I don't think so|Saya rasa tidak|"Will it rain?" "I don't think so."
+Maybe|Mungkin|Maybe I can come tomorrow.
+Not yet|Belum|"Are you ready?" "Not yet."
+Not bad|Lumayan|"How was the movie?" "Not bad."
+All right|Baiklah|All right, let's go.
+Okay|Oke|Okay, I understand.
+Sure|Tentu|"Can I use your pen?" "Sure."
+Yes, please|Ya, boleh / Ya, tolong|"More tea?" "Yes, please."
+No, thank you|Tidak, terima kasih|"Do you want some cake?" "No, thank you."
+Please help yourself|Silakan ambil sendiri|The food is on the table. Please help yourself.
+Enjoy your meal|Selamat makan|Here's your pizza. Enjoy your meal!
+It's delicious|Ini lezat|Try this soup. It's delicious!
+I'm full|Saya kenyang|No more rice, thank you. I'm full.
+The bill, please|Tolong minta tagihannya|Excuse me, the bill, please.
+A cup of coffee|Secangkir kopi|I drink a cup of coffee every morning.
+A glass of water|Segelas air|Can I have a glass of water, please?
+A piece of cake|Sepotong kue|Would you like a piece of cake?
+A bottle of milk|Sebotol susu|Please buy a bottle of milk.
+A lot of|Banyak|She has a lot of friends.
+A little|Sedikit (tak terhitung)|I speak a little English.
+A few|Beberapa (terhitung)|I have a few questions.
+Every day|Setiap hari|I study English every day.
+Every morning|Setiap pagi|I walk to school every morning.
+On Monday|Pada hari Senin|We have a test on Monday.
+At night|Pada malam hari|I don't go out at night.
+In the morning|Pada pagi hari|I go jogging in the morning.
+In the afternoon|Pada siang/sore hari|We play games in the afternoon.
+In the evening|Pada malam hari|I read in the evening.
+At the weekend|Pada akhir pekan|What do you do at the weekend?
+Last night|Tadi malam|I watched a movie last night.
+Last week|Minggu lalu|I visited my grandma last week.
+Next week|Minggu depan|We have a holiday next week.
+Right now|Sekarang juga|I'm busy right now.
+Right here|Di sini|Put the box right here.
+Over there|Di sana|The bank is over there.
+By bus|Naik bus|I go to school by bus.
+On foot|Berjalan kaki|I go to the market on foot.
+By car|Naik mobil|My dad goes to work by car.
+Of course I can|Tentu saja saya bisa|"Can you help me?" "Of course I can."
+Here it is|Ini dia|"Where is my key?" "Here it is."
+Come here|Ke sini|Come here, I want to show you something.
+Look at this|Lihat ini|Look at this picture! It's beautiful.
+Follow me|Ikuti saya|Follow me, please. Your room is upstairs.
+Call me|Telepon saya|Call me when you get home.
+Tell me|Beri tahu saya|Tell me about your family.
+Show me|Tunjukkan pada saya|Show me your new phone.
+Give me|Berikan saya|Give me the red pen, please.
+Help me|Bantu saya|Help me carry this box, please.
+I miss you|Saya rindu kamu|I miss you. Come back soon.
+I love you|Saya mencintaimu / sayang kamu|Good night, Mom. I love you.
+Happy New Year|Selamat Tahun Baru|Happy New Year! Let's watch the fireworks.
+Merry Christmas|Selamat Natal|Merry Christmas and happy holidays!
+Welcome|Selamat datang|Welcome to our home!
+Welcome back|Selamat datang kembali|Welcome back! How was your holiday?
+Long time no see|Lama tidak bertemu|Hi, Rudi! Long time no see!
+What's up?|Ada apa? / Apa kabar? (santai)|Hey, Tom! What's up?
+How about you?|Bagaimana denganmu?|I'm from Medan. How about you?
+And you?|Dan kamu?|I'm fine, thanks. And you?
+What's wrong?|Ada apa? (ada masalah)|You look sad. What's wrong?
+Are you OK?|Kamu baik-baik saja?|You fell down! Are you OK?
+It doesn't matter|Tidak apa-apa|You forgot the milk? It doesn't matter.
+Never mind|Sudahlah / Tidak apa-apa|Never mind, we can try again tomorrow.
+Pardon?|Maaf? (minta diulang)|Pardon? Can you say that again?
+Speak up, please|Tolong bicara lebih keras|I can't hear you. Speak up, please.
+Write it down|Tuliskan|This is important. Write it down.
+Try again|Coba lagi|That's not right. Try again.
+Well done|Bagus sekali / Kerja bagus|Well done! You got all the answers right.
+Good job|Kerja bagus|Good job! Your drawing is beautiful.
+I agree|Saya setuju|I agree. It's a good idea.
+Good idea|Ide bagus|"Let's have a picnic." "Good idea!"
+What about|Bagaimana kalau|What about going to the zoo?
+Would you like|Apakah kamu mau|Would you like some tea?
+How was your day?|Bagaimana harimu?|Hi, honey. How was your day?
+Have a good trip|Semoga perjalananmu menyenangkan|Have a good trip to Bali!
+See you soon|Sampai jumpa lagi|Bye! See you soon!
+Talk to you later|Nanti kita ngobrol lagi|I have to go. Talk to you later.
+How do I get to|Bagaimana cara ke|How do I get to the train station?
+Where can I buy|Di mana saya bisa membeli|Where can I buy a ticket?
+I need help|Saya butuh bantuan|Please, I need help!
+Call the police|Panggil polisi|Someone took my bag! Call the police!
+I want to go to|Saya ingin pergi ke|I want to go to the airport.
+Can I pay by card?|Bisakah saya bayar pakai kartu?|Can I pay by card or only cash?
+Do you speak English?|Apakah kamu bisa berbahasa Inggris?|Excuse me, do you speak English?
+I speak a little English|Saya bisa sedikit bahasa Inggris|Sorry, I speak a little English.
+Can I try it on?|Boleh saya mencobanya?|I like this jacket. Can I try it on?
+It's too big|Ini terlalu besar|This shirt is too big for me.
+It's too small|Ini terlalu kecil|These shoes are too small.
+Do you have a smaller one?|Apakah ada yang lebih kecil?|This is too big. Do you have a smaller one?
+I'll take it|Saya ambil yang ini|It's perfect. I'll take it.
