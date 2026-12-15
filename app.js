@@ -151,11 +151,30 @@ async function renderModes() {
         : `<div class="stat"><b>${st.mastered.toLocaleString("id")}</b><span>dari ${st.total.toLocaleString("id")} hafal</span></div>
            <div class="bar" aria-hidden="true"><i style="width:${pct}%"></i></div>
            <p style="margin:-4px 0 16px">Sesi berikutnya: ${sessionSize(st)} kartu${st.due ? ` (${Math.min(st.due, SESSION)} diulang)` : ""}. Materi dibuka sedikit demi sedikit supaya nempel.</p>
-           <button class="btn" data-start="${type}">${st.due ? `Ulangi ${Math.min(st.due, SESSION)} kartu` : "Mulai hafalan"}</button>`}
+           <button class="btn" data-start="${type}">${st.due ? `Ulangi ${Math.min(st.due, SESSION)} kartu` : "Mulai hafalan"}</button>
+           ${st.total > st.unseen ? `<button class="btn ghost" data-cards="${type}" style="margin-top:10px">Kartu saya (${(st.total - st.unseen).toLocaleString("id")})</button>` : ""}`}
     </section>`;
   }).join("");
   view.querySelectorAll("[data-start]").forEach((b) => b.addEventListener("click", () =>
     (exam ? startExam : startSession)(lvl, b.dataset.start)));
+  view.querySelectorAll("[data-cards]").forEach((b) => b.addEventListener("click", () => showCards(lvl, b.dataset.cards)));
+}
+
+/* ---------------- my cards: everything already studied, open any time ---------------- */
+async function showCards(lvl, type) {
+  const seen = (await getData(lvl, type))
+    .map((it) => [it, S.cards[cardKey(lvl, type, it)]]).filter(([, c]) => c)
+    .sort((a, b) => b[1][0] - a[1][0] || a[0].en.localeCompare(b[0].en));
+  const mastered = seen.filter(([, c]) => c[0] >= 4).length;
+  openSheet(`Kartu saya · ${TYPES[type]} ${lvl}`, () => {});
+  $("#sheet-meter").style.width = `${(mastered / seen.length) * 100}%`;
+  $("#sheet-count").textContent = `${mastered}/${seen.length}`; // hafal / dipelajari, same short form as the session counter
+  $("#sheet-body").innerHTML = `
+    <button class="btn" id="practice">Latih ulang ${Math.min(SESSION, seen.length)} kartu acak</button>
+    <p class="small" style="margin:8px 4px 16px">Latihan ini tidak mengubah jadwal kartu yang kamu jawab Hafal. Yang kamu jawab Belum akan muncul lagi di sesi hafalan berikutnya.</p>
+    <ul class="mycards">${seen.map(([it, c]) => `<li><div><b>${esc(it.en)}</b><span>${esc(it.id)}</span></div>
+      ${c[0] >= 4 ? `<span class="tag">Hafal</span>` : `<span class="tag soft">Belajar</span>`}</li>`).join("")}</ul>`;
+  $("#practice").onclick = () => startSession(lvl, type, seen.map(([it]) => it));
 }
 
 function renderProgress() {
@@ -239,7 +258,8 @@ function spring(from, to, velocity, onUpdate, { response = 0.35, damping = 1, st
 const project = (v, d = 0.998) => ((v / 1000) * d) / (1 - d);
 
 /* ---------------- memorize session ---------------- */
-async function startSession(lvl, type) {
+// practice: optional list of already-studied cards to drill outside the schedule
+async function startSession(lvl, type, practice) {
   const items = await getData(lvl, type);
   const t = today();
   const due = [], fresh = [];
@@ -247,11 +267,11 @@ async function startSession(lvl, type) {
     const c = S.cards[cardKey(lvl, type, it)];
     if (!c) fresh.push(it); else if (c[1] <= t) due.push([c[1], it]);
   }
-  const queue = due.sort((a, b) => a[0] - b[0]).slice(0, SESSION).map((d) => d[1]);
-  queue.push(...shuffle(fresh).slice(0, Math.min(NEW_PER_SESSION, SESSION - queue.length)));
+  const queue = practice ? shuffle(practice.slice()).slice(0, SESSION) : due.sort((a, b) => a[0] - b[0]).slice(0, SESSION).map((d) => d[1]);
+  if (!practice) queue.push(...shuffle(fresh).slice(0, Math.min(NEW_PER_SESSION, SESSION - queue.length)));
   const total = queue.length;
   let done = 0, known = 0, again = 0;
-  openSheet(`${TYPES[type]} ${lvl}`, () => { keyHandler = null; });
+  openSheet(`${practice ? "Latih ulang · " : ""}${TYPES[type]} ${lvl}`, () => { keyHandler = null; });
   const body = $("#sheet-body");
 
   if (!total) {
@@ -265,7 +285,7 @@ async function startSession(lvl, type) {
   function rate(item, ok) {
     const k = cardKey(lvl, type, item);
     const box = ok ? Math.min(5, (S.cards[k]?.[0] || 1) + 1) : 1;
-    S.cards[k] = [box, today() + INTERVAL[box]];
+    if (!(practice && ok)) S.cards[k] = [box, today() + INTERVAL[box]]; // early practice must not push the schedule forward
     touchStreak();
     save();
     if (ok) { known++; done++; } else { again++; queue.push(item); } // "Belum" comes back this session
@@ -280,8 +300,8 @@ async function startSession(lvl, type) {
       <div class="ring" style="--p:100"><b>${known}</b></div>
       <h3>Sesi selesai</h3>
       <p>${known} kartu hafal${again ? `, ${again} kali diulang` : ""}. Kartu akan muncul lagi sesuai jadwal.</p>
-      <div class="btns"><button class="btn" id="s-more">Lanjut sesi baru</button><button class="btn ghost" id="s-done">Selesai</button></div></div>`;
-    $("#s-more").onclick = () => startSession(lvl, type);
+      <div class="btns"><button class="btn" id="s-more">${practice ? "Latih lagi" : "Lanjut sesi baru"}</button><button class="btn ghost" id="s-done">Selesai</button></div></div>`;
+    $("#s-more").onclick = () => startSession(lvl, type, practice);
     $("#s-done").onclick = closeSheet;
     $("#s-more").focus();
   }
