@@ -208,7 +208,7 @@ function spring(from, to, velocity, onUpdate, { response = 0.35, damping = 1, st
   const k = (2 * Math.PI / response) ** 2, c = (4 * Math.PI * damping) / response;
   let x = from, v = velocity, last = performance.now(), raf;
   const step = (now) => {
-    const dt = Math.min(0.032, (now - last) / 1000); last = now;
+    const dt = Math.max(0, Math.min(0.032, (now - last) / 1000)); last = now; // rAF time can run behind performance.now()
     v += (-k * (x - to) - c * v) * dt; x += v * dt;
     if ((stopAt && stopAt(x)) || (Math.abs(v) < 4 && Math.abs(x - to) < 0.5)) return onUpdate(stopAt ? x : to, true);
     onUpdate(x, false);
@@ -321,8 +321,11 @@ async function startSession(lvl, type) {
       busy = true;
       stop?.();
       const w = card.offsetWidth, target = (ok ? 1 : -1) * w * 1.6;
-      if (reduceMotion.matches) return rate(item, ok);
-      stop = spring(x, target, v || (ok ? 1500 : -1500), (nx, end) => { paint(nx); if (end) rate(item, ok); },
+      let rated = false;
+      const go = () => { if (!rated) { rated = true; stop?.(); rate(item, ok); } };
+      if (reduceMotion.matches) return go();
+      setTimeout(go, 700); // the card must advance even if the browser throttles or skips animation frames
+      stop = spring(x, target, v || (ok ? 1500 : -1500), (nx, end) => { paint(nx); if (end) go(); },
         { response: 0.4, stopAt: (nx) => Math.abs(nx) > w * 1.3 });
     };
 
