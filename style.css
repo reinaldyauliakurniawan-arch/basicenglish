@@ -212,8 +212,8 @@ input:focus { outline: 2px solid var(--brand); border-color: transparent; }
   position: absolute; top: 24px; padding: 6px 12px; border-radius: 10px; border: 3px solid;
   font-weight: 800; font-size: 1.1rem; letter-spacing: .02em; opacity: 0; pointer-events: none;
 }
-.stamp.yes { left: 24px; color: var(--brand-ink); transform: rotate(-12deg); }
-.stamp.no { right: 24px; color: var(--bad); transform: rotate(12deg); }
+.stamp.yes { right: 24px; color: var(--brand-ink); transform: rotate(12deg); }
+.stamp.no { left: 24px; color: var(--bad); transform: rotate(-12deg); }
 .rate { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
 .rate .no { background: var(--bad-soft); color: var(--bad); }
 

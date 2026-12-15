@@ -107,7 +107,7 @@ async function renderModes() {
     <h1>${exam ? "Ujian" : "Hafalan"}</h1>
     <p class="lead">${exam
       ? `${EXAM_SIZE} soal pilihan ganda. Lulus kalau skor ${PASS}% atau lebih.`
-      : "Balik kartu, lalu geser ke kanan kalau sudah hafal, ke kiri kalau belum."}</p>
+      : "Geser kartu ke kiri kalau sudah hafal, ke kanan kalau belum. Ketuk kartu untuk lihat arti."}</p>
     ${levelSeg()}
     <div class="cards" id="mode-cards"><div class="spinner" role="status" aria-label="Memuat"></div></div>`;
   bindSeg();
@@ -219,7 +219,6 @@ function spring(from, to, velocity, onUpdate, { response = 0.35, damping = 1, st
 }
 // Apple's deceleration projection: where a flick would come to rest.
 const project = (v, d = 0.998) => ((v / 1000) * d) / (1 - d);
-const rubberband = (x, dim, c = 0.55) => (x * dim * c) / (dim + c * Math.abs(x));
 
 /* ---------------- memorize session ---------------- */
 async function startSession(lvl, type) {
@@ -294,6 +293,7 @@ async function startSession(lvl, type) {
       </div>
       <div class="rate" id="rate">
         <button class="btn ghost" id="flip-btn" style="grid-column:1/-1">Lihat arti</button>
+        <button class="btn" id="r-yes">← Hafal</button><button class="btn no" id="r-no">Belum →</button>
       </div>`;
     const card = $("#flash"), stampYes = $(".stamp.yes", card), stampNo = $(".stamp.no", card);
     let flipped = false, x = 0, stop = null, busy = false;
@@ -302,30 +302,26 @@ async function startSession(lvl, type) {
       x = nx;
       card.style.transform = `translateX(${x}px) rotate(${x * 0.04}deg)`;
       const p = Math.min(1, Math.abs(x) / 120);
-      stampYes.style.opacity = x > 0 ? p : 0;
-      stampNo.style.opacity = x < 0 ? p : 0;
+      stampYes.style.opacity = x < 0 ? p : 0; // left = hafal, everywhere: swipe, buttons, arrow keys
+      stampNo.style.opacity = x > 0 ? p : 0;
     };
     const flip = () => {
       if (busy) return;
       flipped = !flipped;
       card.classList.toggle("flipped", flipped);
       card.setAttribute("aria-label", flipped ? `${item.en}: ${item.id}` : `Kartu: ${item.en}. Tekan untuk membalik.`);
-      if (flipped && $("#flip-btn")) {
-        $("#rate").innerHTML = `<button class="btn no" id="r-no">← Belum</button><button class="btn" id="r-yes">Hafal →</button>`;
-        $("#r-no").onclick = () => decide(false, 0);
-        $("#r-yes").onclick = () => decide(true, 0);
-      }
+      $("#flip-btn")?.remove(); // already seen the answer
     };
     const decide = (ok, v) => {
-      if (busy || !flipped) return;
+      if (busy) return;
       busy = true;
       stop?.();
-      const w = card.offsetWidth, target = (ok ? 1 : -1) * w * 1.6;
+      const w = card.offsetWidth, target = (ok ? -1 : 1) * w * 1.6;
       let rated = false;
       const go = () => { if (!rated) { rated = true; stop?.(); rate(item, ok); } };
       if (reduceMotion.matches) return go();
       setTimeout(go, 700); // the card must advance even if the browser throttles or skips animation frames
-      stop = spring(x, target, v || (ok ? 1500 : -1500), (nx, end) => { paint(nx); if (end) go(); },
+      stop = spring(x, target, v || (ok ? -1500 : 1500), (nx, end) => { paint(nx); if (end) go(); },
         { response: 0.4, stopAt: (nx) => Math.abs(nx) > w * 1.3 });
     };
 
@@ -347,7 +343,7 @@ async function startSession(lvl, type) {
       }
       hist.push([e.clientX, e.timeStamp]); if (hist.length > 6) hist.shift();
       const raw = origin + dx;
-      paint(flipped ? raw : rubberband(raw, card.offsetWidth)); // can't rate before seeing the answer
+      paint(raw); // rating without flipping is allowed: people often already know the word
     });
     const release = (e) => {
       if (e.pointerId !== pid) return;
@@ -356,19 +352,21 @@ async function startSession(lvl, type) {
       const [x0, t0] = hist[0], [x1, t1] = hist[hist.length - 1];
       const v = t1 > t0 ? ((x1 - x0) / (t1 - t0)) * 1000 : 0;
       const landing = x + project(v);
-      if (flipped && Math.abs(landing) > card.offsetWidth * 0.5) return decide(landing > 0, v);
-      stop = spring(x, 0, v, (nx) => paint(nx), { response: 0.35, damping: flipped ? 0.8 : 1 });
+      if (Math.abs(landing) > card.offsetWidth * 0.5) return decide(landing < 0, v);
+      stop = spring(x, 0, v, (nx) => paint(nx), { response: 0.35, damping: 0.8 });
     };
     card.addEventListener("pointerup", release);
     card.addEventListener("pointercancel", release);
     card.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); flip(); } });
     $("#flip-btn").onclick = flip;
+    $("#r-no").onclick = () => decide(false, 0);
+    $("#r-yes").onclick = () => decide(true, 0);
 
     keyHandler = (e) => {
       if (e.target.tagName === "BUTTON" && (e.key === " " || e.key === "Enter")) return; // let buttons click
       if (e.key === " " || (e.key === "Enter" && e.target === document.body)) { e.preventDefault(); if (!flipped) flip(); }
-      else if (e.key === "ArrowRight") decide(true, 0);
-      else if (e.key === "ArrowLeft") decide(false, 0);
+      else if (e.key === "ArrowLeft") decide(true, 0);
+      else if (e.key === "ArrowRight") decide(false, 0);
     };
     card.focus({ preventScroll: true });
   }
